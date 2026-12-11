@@ -210,10 +210,11 @@ set -a; . /root/.config/muslimsalat-alexa.env; set +a; bash deploy.sh muslimsala
 
 ### The skills in the developer console
 
-Status on 11 December 2026: both skills are built, tested in the simulator (launch, city, prayer times, Qibla, the voice
-permission for reminders, the adhan; recitation, translation with the verse clip, Arabic), and their store listings (all six
-locales), privacy and availability are filled in. Validation passes except one item only the account owner can confirm:
-**Distribution › Privacy & Compliance › "Export Compliance: I certify…"**, then **Certification › Submission › Submit for review**.
+Status on 11 December 2026: both skills are **submitted for certification** ("Certify and publish now"; status In Review).
+They were tested in the simulator: launch, city, prayer times, Qibla, the adhan; reminders end to end (voice permission
+granted, 75 reminders created for 14 days in London, status, then all removed with "stop the reminders"); recitation,
+translation with the verse clip, Arabic. Store listings (all six locales), privacy, export compliance and availability are
+filled in, and validation passes with zero errors.
 
 Both skills were created in the console (self-hosted endpoint, wildcard certificate), with the interaction models from
 `skill-package/` pasted into the JSON editor, the English locales synced to en-US, Arabic added, Audio Player on for Global Quran,
