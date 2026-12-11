@@ -53,6 +53,15 @@ func TestModels(t *testing.T) {
 				if !strings.Contains(src, strconv.Quote(in.Name)) {
 					t.Errorf("%s: %s has no handler in %s", path, in.Name, sk.dir)
 				}
+				for _, sl := range in.Slots {
+					used := false
+					for _, s := range in.Samples {
+						used = used || strings.Contains(s, "{"+sl.Name+"}")
+					}
+					if !used {
+						t.Errorf("%s: %s: slot %s is in no sample", path, in.Name, sl.Name)
+					}
+				}
 				for _, s := range in.Samples {
 					if strings.ContainsAny(s, ".,?!") {
 						t.Errorf("%s: sample %q has punctuation", in.Name, s)

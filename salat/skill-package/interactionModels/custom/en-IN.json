@@ -158,7 +158,9 @@
             "what is the date in the hijri calendar",
             "what islamic month is it",
             "what hijri month is it",
-            "what's the date in the hijri calendar"
+            "what's the date in the hijri calendar",
+            "islamic date in {city}",
+            "hijri date in {city}"
           ]
         },
         {
@@ -236,7 +238,12 @@
             "what day of ramadan is it",
             "which day of ramadan is it",
             "ramadan",
-            "ramadan timetable"
+            "ramadan timetable",
+            "ramadan times in {city}",
+            "ramadan times for {city}",
+            "ramadan timetable in {city}",
+            "ramadan timetable for {city}",
+            "when does ramadan start in {city}"
           ]
         },
         {
