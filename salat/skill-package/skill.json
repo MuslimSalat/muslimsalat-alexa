@@ -1,0 +1,249 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sslCertificateType": "Trusted",
+          "uri": "https://alexa.muslimsalat.com/salat"
+        }
+      }
+    },
+    "events": {
+      "endpoint": {
+        "sslCertificateType": "Trusted",
+        "uri": "https://alexa.muslimsalat.com/salat"
+      },
+      "subscriptions": [
+        {
+          "eventName": "SKILL_DISABLED"
+        },
+        {
+          "eventName": "SKILL_PERMISSION_ACCEPTED"
+        },
+        {
+          "eventName": "SKILL_PERMISSION_CHANGED"
+        }
+      ]
+    },
+    "manifestVersion": "1.0",
+    "permissions": [
+      {
+        "name": "alexa::alerts:reminders:skill:readwrite"
+      },
+      {
+        "name": "read::alexa:device:all:address"
+      }
+    ],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "containsAds": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "locales": {
+        "ar-SA": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-AU": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-CA": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-GB": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-IN": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-US": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        }
+      },
+      "usesHealthInfo": false,
+      "usesPersonalInfo": true
+    },
+    "publishingInformation": {
+      "category": "RELIGION_AND_SPIRITUALITY",
+      "distributionMode": "PUBLIC",
+      "isAvailableWorldwide": true,
+      "locales": {
+        "ar-SA": {
+          "description": "مسلم صلاة يعطيك مواقيت الصلاة حسب تقويم مسجدك المحلي حيث يعرفه موقع MuslimSalat.com، وإلا فحسب طريقة الحساب المعتمدة في بلدك، ويذكر دائماً مصدر المواقيت.\n\nاسأل:\n• \"متى المغرب؟\" أو \"متى الفجر غداً؟\"\n• \"ما الصلاة القادمة؟\"\n• \"مواقيت الصلاة\"\n• \"ذكرني بأوقات الصلاة\": تذكرة عند كل صلاة تتبع تغير المواقيت يوماً بيوم، مع الجمعة وتذكير السحور في رمضان\n• \"أين القبلة؟\"\n• \"متى الإفطار؟\" و\"متى السحور؟\" و\"متى رمضان؟\"\n• \"ما التاريخ الهجري؟\"\n• \"شغل الأذان\" (للفجر أذانه الخاص)\n\nقل اسم مدينتك (\"مدينتي الرياض\")، أو اسمح باستخدام عنوان الجهاز: تُستخدم المدينة فقط. مجاني وبدون إعلانات من MuslimSalat.com.",
+          "examplePhrases": [
+            "أليكسا، افتحي مسلم صلاة",
+            "أليكسا، اسألي مسلم صلاة متى المغرب",
+            "أليكسا، اطلبي من مسلم صلاة ذكرني بأوقات الصلاة"
+          ],
+          "keywords": [
+            "مواقيت الصلاة",
+            "الصلاة",
+            "الأذان",
+            "القبلة",
+            "رمضان",
+            "الإفطار",
+            "السحور",
+            "التاريخ الهجري",
+            "مسجد",
+            "إسلام"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "مسلم صلاة",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "مواقيت الصلاة حسب تقويم مسجدك المحلي، مع تذكير بالصلاة والقبلة ورمضان والأذان."
+        },
+        "en-AU": {
+          "description": "MuslimSalat gives you prayer times from your local mosque's own timetable wherever MuslimSalat.com knows one (for example, London follows Regent's Park Mosque), and otherwise your country's usual calculation method. It always says whose times they are.\n\nAsk:\n• \"When is Maghrib?\" or \"When is Fajr tomorrow?\"\n• \"What's the next prayer?\"\n• \"Prayer times\" for all of today's times\n• \"Remind me at prayer times\": a reminder at each prayer (or the ones you choose), set from the timetable so it moves with the times every day, with Jumu'ah on Fridays and a suhoor reminder in Ramadan\n• \"Which way is the Qibla?\"\n• \"When is iftar?\", \"When does suhoor end?\" and \"When is Ramadan?\"\n• \"What's the Islamic date?\"\n• \"Play the adhan\" (Fajr has its own adhan)\n• \"Use Hanafi Asr\", or \"Use my local mosque\" to go back to the mosque's timetable\n\nTell it your city (\"my city is Manchester\"), or allow it to use your device's address: only the city is used. Free, with no ads, from MuslimSalat.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, open Muslim Salat",
+            "Alexa, ask Muslim Salat when is Maghrib",
+            "Alexa, ask Muslim Salat to remind me at prayer times"
+          ],
+          "keywords": [
+            "prayer times",
+            "salat",
+            "salah",
+            "namaz",
+            "adhan",
+            "azan",
+            "athan",
+            "islam",
+            "muslim",
+            "mosque",
+            "qibla",
+            "ramadan",
+            "iftar",
+            "suhoor",
+            "hijri"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "MuslimSalat",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "Prayer times from your local mosque's timetable, prayer reminders, Qibla, Ramadan and the adhan."
+        },
+        "en-CA": {
+          "description": "MuslimSalat gives you prayer times from your local mosque's own timetable wherever MuslimSalat.com knows one (for example, London follows Regent's Park Mosque), and otherwise your country's usual calculation method. It always says whose times they are.\n\nAsk:\n• \"When is Maghrib?\" or \"When is Fajr tomorrow?\"\n• \"What's the next prayer?\"\n• \"Prayer times\" for all of today's times\n• \"Remind me at prayer times\": a reminder at each prayer (or the ones you choose), set from the timetable so it moves with the times every day, with Jumu'ah on Fridays and a suhoor reminder in Ramadan\n• \"Which way is the Qibla?\"\n• \"When is iftar?\", \"When does suhoor end?\" and \"When is Ramadan?\"\n• \"What's the Islamic date?\"\n• \"Play the adhan\" (Fajr has its own adhan)\n• \"Use Hanafi Asr\", or \"Use my local mosque\" to go back to the mosque's timetable\n\nTell it your city (\"my city is Manchester\"), or allow it to use your device's address: only the city is used. Free, with no ads, from MuslimSalat.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, open Muslim Salat",
+            "Alexa, ask Muslim Salat when is Maghrib",
+            "Alexa, ask Muslim Salat to remind me at prayer times"
+          ],
+          "keywords": [
+            "prayer times",
+            "salat",
+            "salah",
+            "namaz",
+            "adhan",
+            "azan",
+            "athan",
+            "islam",
+            "muslim",
+            "mosque",
+            "qibla",
+            "ramadan",
+            "iftar",
+            "suhoor",
+            "hijri"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "MuslimSalat",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "Prayer times from your local mosque's timetable, prayer reminders, Qibla, Ramadan and the adhan."
+        },
+        "en-GB": {
+          "description": "MuslimSalat gives you prayer times from your local mosque's own timetable wherever MuslimSalat.com knows one (for example, London follows Regent's Park Mosque), and otherwise your country's usual calculation method. It always says whose times they are.\n\nAsk:\n• \"When is Maghrib?\" or \"When is Fajr tomorrow?\"\n• \"What's the next prayer?\"\n• \"Prayer times\" for all of today's times\n• \"Remind me at prayer times\": a reminder at each prayer (or the ones you choose), set from the timetable so it moves with the times every day, with Jumu'ah on Fridays and a suhoor reminder in Ramadan\n• \"Which way is the Qibla?\"\n• \"When is iftar?\", \"When does suhoor end?\" and \"When is Ramadan?\"\n• \"What's the Islamic date?\"\n• \"Play the adhan\" (Fajr has its own adhan)\n• \"Use Hanafi Asr\", or \"Use my local mosque\" to go back to the mosque's timetable\n\nTell it your city (\"my city is Manchester\"), or allow it to use your device's address: only the city is used. Free, with no ads, from MuslimSalat.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, open Muslim Salat",
+            "Alexa, ask Muslim Salat when is Maghrib",
+            "Alexa, ask Muslim Salat to remind me at prayer times"
+          ],
+          "keywords": [
+            "prayer times",
+            "salat",
+            "salah",
+            "namaz",
+            "adhan",
+            "azan",
+            "athan",
+            "islam",
+            "muslim",
+            "mosque",
+            "qibla",
+            "ramadan",
+            "iftar",
+            "suhoor",
+            "hijri"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "MuslimSalat",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "Prayer times from your local mosque's timetable, prayer reminders, Qibla, Ramadan and the adhan."
+        },
+        "en-IN": {
+          "description": "MuslimSalat gives you prayer times from your local mosque's own timetable wherever MuslimSalat.com knows one (for example, London follows Regent's Park Mosque), and otherwise your country's usual calculation method. It always says whose times they are.\n\nAsk:\n• \"When is Maghrib?\" or \"When is Fajr tomorrow?\"\n• \"What's the next prayer?\"\n• \"Prayer times\" for all of today's times\n• \"Remind me at prayer times\": a reminder at each prayer (or the ones you choose), set from the timetable so it moves with the times every day, with Jumu'ah on Fridays and a suhoor reminder in Ramadan\n• \"Which way is the Qibla?\"\n• \"When is iftar?\", \"When does suhoor end?\" and \"When is Ramadan?\"\n• \"What's the Islamic date?\"\n• \"Play the adhan\" (Fajr has its own adhan)\n• \"Use Hanafi Asr\", or \"Use my local mosque\" to go back to the mosque's timetable\n\nTell it your city (\"my city is Manchester\"), or allow it to use your device's address: only the city is used. Free, with no ads, from MuslimSalat.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, open Muslim Salat",
+            "Alexa, ask Muslim Salat when is Maghrib",
+            "Alexa, ask Muslim Salat to remind me at prayer times"
+          ],
+          "keywords": [
+            "prayer times",
+            "salat",
+            "salah",
+            "namaz",
+            "adhan",
+            "azan",
+            "athan",
+            "islam",
+            "muslim",
+            "mosque",
+            "qibla",
+            "ramadan",
+            "iftar",
+            "suhoor",
+            "hijri"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "MuslimSalat",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "Prayer times from your local mosque's timetable, prayer reminders, Qibla, Ramadan and the adhan."
+        },
+        "en-US": {
+          "description": "MuslimSalat gives you prayer times from your local mosque's own timetable wherever MuslimSalat.com knows one (for example, London follows Regent's Park Mosque), and otherwise your country's usual calculation method. It always says whose times they are.\n\nAsk:\n• \"When is Maghrib?\" or \"When is Fajr tomorrow?\"\n• \"What's the next prayer?\"\n• \"Prayer times\" for all of today's times\n• \"Remind me at prayer times\": a reminder at each prayer (or the ones you choose), set from the timetable so it moves with the times every day, with Jumu'ah on Fridays and a suhoor reminder in Ramadan\n• \"Which way is the Qibla?\"\n• \"When is iftar?\", \"When does suhoor end?\" and \"When is Ramadan?\"\n• \"What's the Islamic date?\"\n• \"Play the adhan\" (Fajr has its own adhan)\n• \"Use Hanafi Asr\", or \"Use my local mosque\" to go back to the mosque's timetable\n\nTell it your city (\"my city is Manchester\"), or allow it to use your device's address: only the city is used. Free, with no ads, from MuslimSalat.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, open Muslim Salat",
+            "Alexa, ask Muslim Salat when is Maghrib",
+            "Alexa, ask Muslim Salat to remind me at prayer times"
+          ],
+          "keywords": [
+            "prayer times",
+            "salat",
+            "salah",
+            "namaz",
+            "adhan",
+            "azan",
+            "athan",
+            "islam",
+            "muslim",
+            "mosque",
+            "qibla",
+            "ramadan",
+            "iftar",
+            "suhoor",
+            "hijri"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/salat-512.png",
+          "name": "MuslimSalat",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/salat-108.png",
+          "summary": "Prayer times from your local mosque's timetable, prayer reminders, Qibla, Ramadan and the adhan."
+        }
+      },
+      "testingInstructions": "Endpoint: https://alexa.muslimsalat.com/salat (Go service, source github.com/MuslimSalat/muslimsalat-alexa). No account linking.\n1. \"open muslim salat\": with no place it asks for a city. Say \"my city is London\". Times for London follow Regent's Park Mosque; every answer names whose timetable it is.\n2. \"ask muslim salat when is Maghrib\", \"next prayer\", \"prayer times\", \"prayer times tomorrow\", \"which way is the qibla\", \"what's the Islamic date\", \"when is iftar\" (outside Ramadan it gives the expected start of Ramadan and the first day's times).\n3. Reminders: \"ask muslim salat to remind me at prayer times\". The user's request is their consent for the batch the skill describes: one reminder at each prayer (Fajr, Dhuhr, Asr, Maghrib, Isha; in Ramadan also suhoor) for the next 14 days. Prayer times change daily, so these are one-off reminders at each day's exact time, not a repeating reminder; the skill adds the following days whenever the user talks to it (Alexa allows creating reminders only in session), and the last reminder says how to renew. Without the reminders permission the skill asks for it by voice (Connections AskFor). \"turn off reminders\" deletes them. \"remind me at fajr\" adds one prayer.\n4. \"ask muslim salat to play the adhan\" plays a 3.5-minute adhan in SSML (Fajr: \"play the fajr adhan\", 4 minutes).\n5. The device address permission is optional: \"use my device address\". Only city, region and country are read."
+    }
+  }
+}

@@ -1,0 +1,1454 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "القرآن العالمي",
+      "intents": [
+        {
+          "name": "PlaySurahIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "اقرأ سورة {surah}",
+            "شغل سورة {surah}",
+            "رتل سورة {surah}",
+            "اتل سورة {surah}",
+            "أسمعني سورة {surah}",
+            "سورة {surah}",
+            "اقرأ {surah}",
+            "شغل {surah}",
+            "اقرأ السورة رقم {number}",
+            "شغل السورة رقم {number}",
+            "السورة رقم {number}",
+            "اقرأ سورة {surah} بصوت {reciter}",
+            "اقرأ سورة {surah} للقارئ {reciter}",
+            "شغل سورة {surah} بصوت {reciter}",
+            "شغل سورة {surah} للقارئ {reciter}",
+            "سورة {surah} بصوت {reciter}"
+          ]
+        },
+        {
+          "name": "PlayAyahIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "ayah",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "اقرأ سورة {surah} من الآية {ayah}",
+            "شغل سورة {surah} من الآية {ayah}",
+            "اقرأ الآية {ayah} من سورة {surah}",
+            "شغل الآية {ayah} من سورة {surah}",
+            "سورة {surah} الآية {ayah}",
+            "اقرأ السورة رقم {number} من الآية {ayah}",
+            "شغل السورة رقم {number} من الآية {ayah}",
+            "اقرأ سورة {surah} من الآية {ayah} بصوت {reciter}",
+            "شغل سورة {surah} من الآية {ayah} بصوت {reciter}"
+          ]
+        },
+        {
+          "name": "PlayPassageIntent",
+          "slots": [
+            {
+              "name": "passage",
+              "type": "PASSAGE"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "اقرأ {passage}",
+            "شغل {passage}",
+            "{passage}",
+            "اقرأ {passage} بصوت {reciter}",
+            "شغل {passage} بصوت {reciter}"
+          ]
+        },
+        {
+          "name": "ContinueIntent",
+          "samples": [
+            "تابع",
+            "أكمل",
+            "تابع التلاوة",
+            "تابع القراءة",
+            "أكمل من حيث توقفت",
+            "استأنف التلاوة",
+            "استأنف القراءة",
+            "أكمل التلاوة"
+          ]
+        },
+        {
+          "name": "ChooseReciterIntent",
+          "slots": [
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "القارئ {reciter}",
+            "اختر القارئ إلى {reciter}",
+            "اختر القارئ {reciter}",
+            "غير القارئ إلى {reciter}",
+            "غير القارئ {reciter}",
+            "بصوت {reciter}",
+            "استخدم {reciter}",
+            "أريد {reciter}"
+          ]
+        },
+        {
+          "name": "ListRecitersIntent",
+          "samples": [
+            "من هم القراء",
+            "من القراء",
+            "ما هم القراء",
+            "ما القراء",
+            "القراء المتاحون",
+            "أي قراء عندك"
+          ]
+        },
+        {
+          "name": "TranslateIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "ayah",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "passage",
+              "type": "PASSAGE"
+            }
+          ],
+          "samples": [
+            "تفسير سورة {surah} الآية {ayah}",
+            "معنى سورة {surah} الآية {ayah}",
+            "تفسير الآية {ayah} من سورة {surah}",
+            "معنى الآية {ayah} من سورة {surah}",
+            "تفسير {passage}",
+            "معنى {passage}",
+            "فسر الآية {ayah} من سورة {surah}",
+            "اشرح الآية {ayah} من سورة {surah}",
+            "تفسير السورة رقم {number} الآية {ayah}",
+            "معنى السورة رقم {number} الآية {ayah}"
+          ]
+        },
+        {
+          "name": "VerseOfTheDayIntent",
+          "samples": [
+            "آية اليوم",
+            "ما آية اليوم",
+            "ما هي آية اليوم",
+            "أسمعني آية اليوم"
+          ]
+        },
+        {
+          "name": "WhatIsPlayingIntent",
+          "samples": [
+            "ما هذه السورة",
+            "ما هذي السورة",
+            "أي سورة هذه",
+            "ماذا يشغل",
+            "من القارئ"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent"
+        },
+        {
+          "name": "AMAZON.CancelIntent"
+        },
+        {
+          "name": "AMAZON.StopIntent"
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent"
+        },
+        {
+          "name": "AMAZON.FallbackIntent"
+        },
+        {
+          "name": "AMAZON.YesIntent"
+        },
+        {
+          "name": "AMAZON.NoIntent"
+        },
+        {
+          "name": "AMAZON.PauseIntent"
+        },
+        {
+          "name": "AMAZON.ResumeIntent"
+        },
+        {
+          "name": "AMAZON.NextIntent"
+        },
+        {
+          "name": "AMAZON.PreviousIntent"
+        },
+        {
+          "name": "AMAZON.StartOverIntent"
+        },
+        {
+          "name": "AMAZON.RepeatIntent"
+        },
+        {
+          "name": "AMAZON.LoopOnIntent"
+        },
+        {
+          "name": "AMAZON.LoopOffIntent"
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent"
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent"
+        }
+      ],
+      "types": [
+        {
+          "name": "SURAH",
+          "values": [
+            {
+              "id": "1",
+              "name": {
+                "value": "الفاتحة",
+                "synonyms": [
+                  "فاتحة",
+                  "الحمد",
+                  "أم الكتاب"
+                ]
+              }
+            },
+            {
+              "id": "2",
+              "name": {
+                "value": "البقرة",
+                "synonyms": [
+                  "بقرة"
+                ]
+              }
+            },
+            {
+              "id": "3",
+              "name": {
+                "value": "آل عمران"
+              }
+            },
+            {
+              "id": "4",
+              "name": {
+                "value": "النساء",
+                "synonyms": [
+                  "نساء"
+                ]
+              }
+            },
+            {
+              "id": "5",
+              "name": {
+                "value": "المائدة",
+                "synonyms": [
+                  "مائدة"
+                ]
+              }
+            },
+            {
+              "id": "6",
+              "name": {
+                "value": "الأنعام",
+                "synonyms": [
+                  "أنعام"
+                ]
+              }
+            },
+            {
+              "id": "7",
+              "name": {
+                "value": "الأعراف",
+                "synonyms": [
+                  "أعراف"
+                ]
+              }
+            },
+            {
+              "id": "8",
+              "name": {
+                "value": "الأنفال",
+                "synonyms": [
+                  "أنفال"
+                ]
+              }
+            },
+            {
+              "id": "9",
+              "name": {
+                "value": "التوبة",
+                "synonyms": [
+                  "توبة",
+                  "براءة"
+                ]
+              }
+            },
+            {
+              "id": "10",
+              "name": {
+                "value": "يونس"
+              }
+            },
+            {
+              "id": "11",
+              "name": {
+                "value": "هود"
+              }
+            },
+            {
+              "id": "12",
+              "name": {
+                "value": "يوسف"
+              }
+            },
+            {
+              "id": "13",
+              "name": {
+                "value": "الرعد",
+                "synonyms": [
+                  "رعد"
+                ]
+              }
+            },
+            {
+              "id": "14",
+              "name": {
+                "value": "ابراهيم"
+              }
+            },
+            {
+              "id": "15",
+              "name": {
+                "value": "الحجر",
+                "synonyms": [
+                  "حجر"
+                ]
+              }
+            },
+            {
+              "id": "16",
+              "name": {
+                "value": "النحل",
+                "synonyms": [
+                  "نحل"
+                ]
+              }
+            },
+            {
+              "id": "17",
+              "name": {
+                "value": "الإسراء",
+                "synonyms": [
+                  "إسراء",
+                  "بني إسرائيل"
+                ]
+              }
+            },
+            {
+              "id": "18",
+              "name": {
+                "value": "الكهف",
+                "synonyms": [
+                  "كهف"
+                ]
+              }
+            },
+            {
+              "id": "19",
+              "name": {
+                "value": "مريم"
+              }
+            },
+            {
+              "id": "20",
+              "name": {
+                "value": "طه"
+              }
+            },
+            {
+              "id": "21",
+              "name": {
+                "value": "الأنبياء",
+                "synonyms": [
+                  "أنبياء"
+                ]
+              }
+            },
+            {
+              "id": "22",
+              "name": {
+                "value": "الحج",
+                "synonyms": [
+                  "حج"
+                ]
+              }
+            },
+            {
+              "id": "23",
+              "name": {
+                "value": "المؤمنون",
+                "synonyms": [
+                  "مؤمنون"
+                ]
+              }
+            },
+            {
+              "id": "24",
+              "name": {
+                "value": "النور",
+                "synonyms": [
+                  "نور"
+                ]
+              }
+            },
+            {
+              "id": "25",
+              "name": {
+                "value": "الفرقان",
+                "synonyms": [
+                  "فرقان"
+                ]
+              }
+            },
+            {
+              "id": "26",
+              "name": {
+                "value": "الشعراء",
+                "synonyms": [
+                  "شعراء"
+                ]
+              }
+            },
+            {
+              "id": "27",
+              "name": {
+                "value": "النمل",
+                "synonyms": [
+                  "نمل"
+                ]
+              }
+            },
+            {
+              "id": "28",
+              "name": {
+                "value": "القصص",
+                "synonyms": [
+                  "قصص"
+                ]
+              }
+            },
+            {
+              "id": "29",
+              "name": {
+                "value": "العنكبوت",
+                "synonyms": [
+                  "عنكبوت"
+                ]
+              }
+            },
+            {
+              "id": "30",
+              "name": {
+                "value": "الروم",
+                "synonyms": [
+                  "روم"
+                ]
+              }
+            },
+            {
+              "id": "31",
+              "name": {
+                "value": "لقمان"
+              }
+            },
+            {
+              "id": "32",
+              "name": {
+                "value": "السجدة",
+                "synonyms": [
+                  "سجدة"
+                ]
+              }
+            },
+            {
+              "id": "33",
+              "name": {
+                "value": "الأحزاب",
+                "synonyms": [
+                  "أحزاب"
+                ]
+              }
+            },
+            {
+              "id": "34",
+              "name": {
+                "value": "سبأ"
+              }
+            },
+            {
+              "id": "35",
+              "name": {
+                "value": "فاطر"
+              }
+            },
+            {
+              "id": "36",
+              "name": {
+                "value": "يس",
+                "synonyms": [
+                  "ياسين"
+                ]
+              }
+            },
+            {
+              "id": "37",
+              "name": {
+                "value": "الصافات",
+                "synonyms": [
+                  "صافات"
+                ]
+              }
+            },
+            {
+              "id": "38",
+              "name": {
+                "value": "ص"
+              }
+            },
+            {
+              "id": "39",
+              "name": {
+                "value": "الزمر",
+                "synonyms": [
+                  "زمر"
+                ]
+              }
+            },
+            {
+              "id": "40",
+              "name": {
+                "value": "غافر"
+              }
+            },
+            {
+              "id": "41",
+              "name": {
+                "value": "فصلت"
+              }
+            },
+            {
+              "id": "42",
+              "name": {
+                "value": "الشورى",
+                "synonyms": [
+                  "شورى"
+                ]
+              }
+            },
+            {
+              "id": "43",
+              "name": {
+                "value": "الزخرف",
+                "synonyms": [
+                  "زخرف"
+                ]
+              }
+            },
+            {
+              "id": "44",
+              "name": {
+                "value": "الدخان",
+                "synonyms": [
+                  "دخان"
+                ]
+              }
+            },
+            {
+              "id": "45",
+              "name": {
+                "value": "الجاثية",
+                "synonyms": [
+                  "جاثية"
+                ]
+              }
+            },
+            {
+              "id": "46",
+              "name": {
+                "value": "الأحقاف",
+                "synonyms": [
+                  "أحقاف"
+                ]
+              }
+            },
+            {
+              "id": "47",
+              "name": {
+                "value": "محمد"
+              }
+            },
+            {
+              "id": "48",
+              "name": {
+                "value": "الفتح",
+                "synonyms": [
+                  "فتح"
+                ]
+              }
+            },
+            {
+              "id": "49",
+              "name": {
+                "value": "الحجرات",
+                "synonyms": [
+                  "حجرات"
+                ]
+              }
+            },
+            {
+              "id": "50",
+              "name": {
+                "value": "ق"
+              }
+            },
+            {
+              "id": "51",
+              "name": {
+                "value": "الذاريات",
+                "synonyms": [
+                  "ذاريات"
+                ]
+              }
+            },
+            {
+              "id": "52",
+              "name": {
+                "value": "الطور",
+                "synonyms": [
+                  "طور"
+                ]
+              }
+            },
+            {
+              "id": "53",
+              "name": {
+                "value": "النجم",
+                "synonyms": [
+                  "نجم"
+                ]
+              }
+            },
+            {
+              "id": "54",
+              "name": {
+                "value": "القمر",
+                "synonyms": [
+                  "قمر"
+                ]
+              }
+            },
+            {
+              "id": "55",
+              "name": {
+                "value": "الرحمن",
+                "synonyms": [
+                  "رحمن"
+                ]
+              }
+            },
+            {
+              "id": "56",
+              "name": {
+                "value": "الواقعة",
+                "synonyms": [
+                  "واقعة"
+                ]
+              }
+            },
+            {
+              "id": "57",
+              "name": {
+                "value": "الحديد",
+                "synonyms": [
+                  "حديد"
+                ]
+              }
+            },
+            {
+              "id": "58",
+              "name": {
+                "value": "المجادلة",
+                "synonyms": [
+                  "مجادلة"
+                ]
+              }
+            },
+            {
+              "id": "59",
+              "name": {
+                "value": "الحشر",
+                "synonyms": [
+                  "حشر"
+                ]
+              }
+            },
+            {
+              "id": "60",
+              "name": {
+                "value": "الممتحنة",
+                "synonyms": [
+                  "ممتحنة"
+                ]
+              }
+            },
+            {
+              "id": "61",
+              "name": {
+                "value": "الصف",
+                "synonyms": [
+                  "صف"
+                ]
+              }
+            },
+            {
+              "id": "62",
+              "name": {
+                "value": "الجمعة",
+                "synonyms": [
+                  "جمعة"
+                ]
+              }
+            },
+            {
+              "id": "63",
+              "name": {
+                "value": "المنافقون",
+                "synonyms": [
+                  "منافقون"
+                ]
+              }
+            },
+            {
+              "id": "64",
+              "name": {
+                "value": "التغابن",
+                "synonyms": [
+                  "تغابن"
+                ]
+              }
+            },
+            {
+              "id": "65",
+              "name": {
+                "value": "الطلاق",
+                "synonyms": [
+                  "طلاق"
+                ]
+              }
+            },
+            {
+              "id": "66",
+              "name": {
+                "value": "التحريم",
+                "synonyms": [
+                  "تحريم"
+                ]
+              }
+            },
+            {
+              "id": "67",
+              "name": {
+                "value": "الملك",
+                "synonyms": [
+                  "ملك",
+                  "تبارك"
+                ]
+              }
+            },
+            {
+              "id": "68",
+              "name": {
+                "value": "القلم",
+                "synonyms": [
+                  "قلم"
+                ]
+              }
+            },
+            {
+              "id": "69",
+              "name": {
+                "value": "الحاقة",
+                "synonyms": [
+                  "حاقة"
+                ]
+              }
+            },
+            {
+              "id": "70",
+              "name": {
+                "value": "المعارج",
+                "synonyms": [
+                  "معارج"
+                ]
+              }
+            },
+            {
+              "id": "71",
+              "name": {
+                "value": "نوح"
+              }
+            },
+            {
+              "id": "72",
+              "name": {
+                "value": "الجن",
+                "synonyms": [
+                  "جن"
+                ]
+              }
+            },
+            {
+              "id": "73",
+              "name": {
+                "value": "المزمل",
+                "synonyms": [
+                  "مزمل"
+                ]
+              }
+            },
+            {
+              "id": "74",
+              "name": {
+                "value": "المدثر",
+                "synonyms": [
+                  "مدثر"
+                ]
+              }
+            },
+            {
+              "id": "75",
+              "name": {
+                "value": "القيامة",
+                "synonyms": [
+                  "قيامة"
+                ]
+              }
+            },
+            {
+              "id": "76",
+              "name": {
+                "value": "الانسان",
+                "synonyms": [
+                  "انسان",
+                  "الدهر"
+                ]
+              }
+            },
+            {
+              "id": "77",
+              "name": {
+                "value": "المرسلات",
+                "synonyms": [
+                  "مرسلات"
+                ]
+              }
+            },
+            {
+              "id": "78",
+              "name": {
+                "value": "النبأ",
+                "synonyms": [
+                  "نبأ",
+                  "عم"
+                ]
+              }
+            },
+            {
+              "id": "79",
+              "name": {
+                "value": "النازعات",
+                "synonyms": [
+                  "نازعات"
+                ]
+              }
+            },
+            {
+              "id": "80",
+              "name": {
+                "value": "عبس"
+              }
+            },
+            {
+              "id": "81",
+              "name": {
+                "value": "التكوير",
+                "synonyms": [
+                  "تكوير"
+                ]
+              }
+            },
+            {
+              "id": "82",
+              "name": {
+                "value": "الإنفطار",
+                "synonyms": [
+                  "إنفطار"
+                ]
+              }
+            },
+            {
+              "id": "83",
+              "name": {
+                "value": "المطففين",
+                "synonyms": [
+                  "مطففين"
+                ]
+              }
+            },
+            {
+              "id": "84",
+              "name": {
+                "value": "الإنشقاق",
+                "synonyms": [
+                  "إنشقاق"
+                ]
+              }
+            },
+            {
+              "id": "85",
+              "name": {
+                "value": "البروج",
+                "synonyms": [
+                  "بروج"
+                ]
+              }
+            },
+            {
+              "id": "86",
+              "name": {
+                "value": "الطارق",
+                "synonyms": [
+                  "طارق"
+                ]
+              }
+            },
+            {
+              "id": "87",
+              "name": {
+                "value": "الأعلى",
+                "synonyms": [
+                  "أعلى"
+                ]
+              }
+            },
+            {
+              "id": "88",
+              "name": {
+                "value": "الغاشية",
+                "synonyms": [
+                  "غاشية"
+                ]
+              }
+            },
+            {
+              "id": "89",
+              "name": {
+                "value": "الفجر",
+                "synonyms": [
+                  "فجر"
+                ]
+              }
+            },
+            {
+              "id": "90",
+              "name": {
+                "value": "البلد",
+                "synonyms": [
+                  "بلد"
+                ]
+              }
+            },
+            {
+              "id": "91",
+              "name": {
+                "value": "الشمس",
+                "synonyms": [
+                  "شمس"
+                ]
+              }
+            },
+            {
+              "id": "92",
+              "name": {
+                "value": "الليل",
+                "synonyms": [
+                  "ليل"
+                ]
+              }
+            },
+            {
+              "id": "93",
+              "name": {
+                "value": "الضحى",
+                "synonyms": [
+                  "ضحى"
+                ]
+              }
+            },
+            {
+              "id": "94",
+              "name": {
+                "value": "الشرح",
+                "synonyms": [
+                  "شرح",
+                  "الانشراح",
+                  "ألم نشرح"
+                ]
+              }
+            },
+            {
+              "id": "95",
+              "name": {
+                "value": "التين",
+                "synonyms": [
+                  "تين"
+                ]
+              }
+            },
+            {
+              "id": "96",
+              "name": {
+                "value": "العلق",
+                "synonyms": [
+                  "علق"
+                ]
+              }
+            },
+            {
+              "id": "97",
+              "name": {
+                "value": "القدر",
+                "synonyms": [
+                  "قدر"
+                ]
+              }
+            },
+            {
+              "id": "98",
+              "name": {
+                "value": "البينة",
+                "synonyms": [
+                  "بينة"
+                ]
+              }
+            },
+            {
+              "id": "99",
+              "name": {
+                "value": "الزلزلة",
+                "synonyms": [
+                  "زلزلة"
+                ]
+              }
+            },
+            {
+              "id": "100",
+              "name": {
+                "value": "العاديات",
+                "synonyms": [
+                  "عاديات"
+                ]
+              }
+            },
+            {
+              "id": "101",
+              "name": {
+                "value": "القارعة",
+                "synonyms": [
+                  "قارعة"
+                ]
+              }
+            },
+            {
+              "id": "102",
+              "name": {
+                "value": "التكاثر",
+                "synonyms": [
+                  "تكاثر"
+                ]
+              }
+            },
+            {
+              "id": "103",
+              "name": {
+                "value": "العصر",
+                "synonyms": [
+                  "عصر"
+                ]
+              }
+            },
+            {
+              "id": "104",
+              "name": {
+                "value": "الهمزة",
+                "synonyms": [
+                  "همزة"
+                ]
+              }
+            },
+            {
+              "id": "105",
+              "name": {
+                "value": "الفيل",
+                "synonyms": [
+                  "فيل"
+                ]
+              }
+            },
+            {
+              "id": "106",
+              "name": {
+                "value": "قريش"
+              }
+            },
+            {
+              "id": "107",
+              "name": {
+                "value": "الماعون",
+                "synonyms": [
+                  "ماعون"
+                ]
+              }
+            },
+            {
+              "id": "108",
+              "name": {
+                "value": "الكوثر",
+                "synonyms": [
+                  "كوثر"
+                ]
+              }
+            },
+            {
+              "id": "109",
+              "name": {
+                "value": "الكافرون",
+                "synonyms": [
+                  "كافرون"
+                ]
+              }
+            },
+            {
+              "id": "110",
+              "name": {
+                "value": "النصر",
+                "synonyms": [
+                  "نصر"
+                ]
+              }
+            },
+            {
+              "id": "111",
+              "name": {
+                "value": "المسد",
+                "synonyms": [
+                  "مسد",
+                  "تبت"
+                ]
+              }
+            },
+            {
+              "id": "112",
+              "name": {
+                "value": "الإخلاص",
+                "synonyms": [
+                  "إخلاص",
+                  "قل هو الله أحد"
+                ]
+              }
+            },
+            {
+              "id": "113",
+              "name": {
+                "value": "الفلق",
+                "synonyms": [
+                  "فلق"
+                ]
+              }
+            },
+            {
+              "id": "114",
+              "name": {
+                "value": "الناس",
+                "synonyms": [
+                  "ناس"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "RECITER",
+          "values": [
+            {
+              "id": "ar.alafasy",
+              "name": {
+                "value": "العفاسي",
+                "synonyms": [
+                  "مشاري",
+                  "مشاري العفاسي"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdurrahmaansudais",
+              "name": {
+                "value": "السديس",
+                "synonyms": [
+                  "عبد الرحمن السديس"
+                ]
+              }
+            },
+            {
+              "id": "ar.saoodshuraym",
+              "name": {
+                "value": "الشريم",
+                "synonyms": [
+                  "سعود الشريم"
+                ]
+              }
+            },
+            {
+              "id": "ar.husary",
+              "name": {
+                "value": "الحصري",
+                "synonyms": [
+                  "محمود خليل الحصري"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdulbasitmurattal",
+              "name": {
+                "value": "عبد الباسط",
+                "synonyms": [
+                  "عبد الباسط عبد الصمد"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdulbasitmujawwad",
+              "name": {
+                "value": "عبد الباسط مجود",
+                "synonyms": [
+                  "المجود"
+                ]
+              }
+            },
+            {
+              "id": "ar.minshawi",
+              "name": {
+                "value": "المنشاوي",
+                "synonyms": [
+                  "محمد صديق المنشاوي"
+                ]
+              }
+            },
+            {
+              "id": "ar.mahermuaiqly",
+              "name": {
+                "value": "ماهر المعيقلي",
+                "synonyms": [
+                  "المعيقلي"
+                ]
+              }
+            },
+            {
+              "id": "ar.ghamadi",
+              "name": {
+                "value": "الغامدي",
+                "synonyms": [
+                  "سعد الغامدي"
+                ]
+              }
+            },
+            {
+              "id": "ar.shaatree",
+              "name": {
+                "value": "الشاطري",
+                "synonyms": [
+                  "أبو بكر الشاطري"
+                ]
+              }
+            },
+            {
+              "id": "ar.ahmedajamy",
+              "name": {
+                "value": "العجمي",
+                "synonyms": [
+                  "أحمد العجمي"
+                ]
+              }
+            },
+            {
+              "id": "ar.yasserdussary",
+              "name": {
+                "value": "ياسر الدوسري",
+                "synonyms": [
+                  "الدوسري"
+                ]
+              }
+            },
+            {
+              "id": "ar.nasseralqatami",
+              "name": {
+                "value": "القطامي",
+                "synonyms": [
+                  "ناصر القطامي"
+                ]
+              }
+            },
+            {
+              "id": "ar.hudhaify",
+              "name": {
+                "value": "الحذيفي",
+                "synonyms": [
+                  "علي الحذيفي"
+                ]
+              }
+            },
+            {
+              "id": "ar.muhammadayyoub",
+              "name": {
+                "value": "محمد أيوب"
+              }
+            },
+            {
+              "id": "ar.abdullahbasfar",
+              "name": {
+                "value": "بصفر",
+                "synonyms": [
+                  "عبد الله بصفر"
+                ]
+              }
+            },
+            {
+              "id": "ar.hanirifai",
+              "name": {
+                "value": "هاني الرفاعي",
+                "synonyms": [
+                  "الرفاعي"
+                ]
+              }
+            },
+            {
+              "id": "ar.faresabbad",
+              "name": {
+                "value": "فارس عباد"
+              }
+            },
+            {
+              "id": "ar.muhammadjibreel",
+              "name": {
+                "value": "محمد جبريل",
+                "synonyms": [
+                  "جبريل"
+                ]
+              }
+            },
+            {
+              "id": "ar.alijaber",
+              "name": {
+                "value": "علي جابر"
+              }
+            }
+          ]
+        },
+        {
+          "name": "PASSAGE",
+          "values": [
+            {
+              "id": "2:255",
+              "name": {
+                "value": "آية الكرسي"
+              }
+            },
+            {
+              "id": "2:285",
+              "name": {
+                "value": "خواتيم البقرة",
+                "synonyms": [
+                  "آمن الرسول",
+                  "آخر آيتين من البقرة"
+                ]
+              }
+            },
+            {
+              "id": "59:22",
+              "name": {
+                "value": "خواتيم الحشر",
+                "synonyms": [
+                  "هو الله الذي لا إله إلا هو"
+                ]
+              }
+            },
+            {
+              "id": "24:35",
+              "name": {
+                "value": "آية النور"
+              }
+            },
+            {
+              "id": "3:190",
+              "name": {
+                "value": "خواتيم آل عمران",
+                "synonyms": [
+                  "إن في خلق السماوات والأرض"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

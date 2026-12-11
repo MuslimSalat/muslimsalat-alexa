@@ -1,0 +1,742 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "muslim salat",
+      "intents": [
+        {
+          "name": "PrayerTimeIntent",
+          "slots": [
+            {
+              "name": "prayer",
+              "type": "PRAYER"
+            },
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            },
+            {
+              "name": "date",
+              "type": "AMAZON.DATE"
+            }
+          ],
+          "samples": [
+            "when is {prayer}",
+            "what time is {prayer}",
+            "when's {prayer}",
+            "what time's {prayer}",
+            "{prayer} time",
+            "{prayer} times",
+            "time for {prayer}",
+            "when is {prayer} today",
+            "when is {prayer} tonight",
+            "what time is {prayer} today",
+            "what time is {prayer} tonight",
+            "when is {prayer} in {city}",
+            "what time is {prayer} in {city}",
+            "when is {prayer} {date}",
+            "what time is {prayer} {date}",
+            "when is {prayer} in {city} {date}",
+            "what time is {prayer} in {city} {date}",
+            "when does {prayer} start",
+            "when does {prayer} begin",
+            "what time does {prayer} start",
+            "when is the {prayer} prayer",
+            "when is the {prayer} adhan",
+            "when is adhan for {prayer}",
+            "what time is {prayer} prayer in {city}"
+          ]
+        },
+        {
+          "name": "NextPrayerIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "what's the next prayer",
+            "what is the next prayer",
+            "when is the next prayer",
+            "next prayer",
+            "the next prayer",
+            "next prayer time",
+            "next prayer in {city}",
+            "what is the next prayer in {city}",
+            "how long until the next prayer",
+            "how long until prayer",
+            "how long till prayer",
+            "when do I pray next",
+            "when is the next adhan",
+            "how much time is left the next prayer",
+            "how much time until the next prayer"
+          ]
+        },
+        {
+          "name": "TodayTimesIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            },
+            {
+              "name": "date",
+              "type": "AMAZON.DATE"
+            }
+          ],
+          "samples": [
+            "prayer times",
+            "today's prayer times",
+            "todays prayer times",
+            "the prayer times",
+            "all prayer times",
+            "salat times",
+            "prayer times for today",
+            "prayer times today",
+            "prayer times in {city}",
+            "prayer times for {city}",
+            "prayer times {date}",
+            "prayer times for {date}",
+            "prayer times in {city} {date}",
+            "what are the prayer times",
+            "tell me the prayer times",
+            "what are today's prayer times",
+            "tell me today's prayer times",
+            "namaz times",
+            "salah times"
+          ]
+        },
+        {
+          "name": "QiblaIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "which way is the qibla",
+            "which way is qibla",
+            "where is the qibla",
+            "where is qibla",
+            "qibla",
+            "qibla direction",
+            "the qibla",
+            "the qibla direction in {city}",
+            "the qibla direction from {city}",
+            "qibla direction in {city}",
+            "qibla direction from {city}",
+            "which direction do I pray",
+            "which direction is the qibla",
+            "which direction should I pray",
+            "where is mecca",
+            "which way is mecca",
+            "direction of the kaaba",
+            "where should I face"
+          ]
+        },
+        {
+          "name": "HijriDateIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "what's the islamic date",
+            "what's the hijri date",
+            "what is the islamic date",
+            "what is the hijri date",
+            "islamic date",
+            "hijri date",
+            "today's islamic date",
+            "today's hijri date",
+            "the islamic date",
+            "the hijri date",
+            "what is the date in the islamic calendar",
+            "what is the date in the hijri calendar",
+            "what islamic month is it",
+            "what hijri month is it",
+            "what's the date in the hijri calendar"
+          ]
+        },
+        {
+          "name": "SuhoorIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "when is suhoor",
+            "when is sehri",
+            "when is suhur",
+            "when is imsak",
+            "what time is suhoor",
+            "what time is sehri",
+            "what time is suhur",
+            "what time is imsak",
+            "when does suhoor end",
+            "when does sehri end",
+            "what time does suhoor end",
+            "what time does sehri end",
+            "suhoor time",
+            "sehri time",
+            "when do I stop eating",
+            "when do I have to stop eating",
+            "when does the fast start",
+            "when should I stop eating",
+            "suhoor time in {city}",
+            "sehri time in {city}"
+          ]
+        },
+        {
+          "name": "IftarIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "when is iftar",
+            "when is iftaar",
+            "what time is iftar",
+            "what time is iftaar",
+            "iftar time",
+            "when do I break my fast",
+            "when do I break the fast",
+            "when can I break my fast",
+            "when can I break the fast",
+            "when does the fast end",
+            "how long until iftar",
+            "how long till iftar",
+            "when is iftar in {city}",
+            "what time is iftar in {city}",
+            "iftar time in {city}"
+          ]
+        },
+        {
+          "name": "RamadanIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "when is ramadan",
+            "when does ramadan start",
+            "when does ramadan begin",
+            "how long until ramadan",
+            "how long till ramadan",
+            "ramadan times",
+            "what day of ramadan is it",
+            "which day of ramadan is it",
+            "ramadan",
+            "ramadan timetable"
+          ]
+        },
+        {
+          "name": "SetCityIntent",
+          "slots": [
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "my city is {city}",
+            "I live in {city}",
+            "I am in {city}",
+            "I'm in {city}",
+            "set my city to {city}",
+            "set my location to {city}",
+            "set my place to {city}",
+            "change my city to {city}",
+            "change my location to {city}",
+            "change my place to {city}",
+            "use {city}",
+            "set {city}",
+            "{city}",
+            "the city is {city}",
+            "change the city to {city}",
+            "change the location to {city}",
+            "change city to {city}",
+            "change location to {city}",
+            "set the city to {city}",
+            "set the location to {city}",
+            "set city to {city}",
+            "set location to {city}",
+            "I moved to {city}"
+          ]
+        },
+        {
+          "name": "UseAddressIntent",
+          "samples": [
+            "use my device address",
+            "use my device location",
+            "use my address",
+            "use my location",
+            "use the device address",
+            "use device address",
+            "use my home address",
+            "find my location"
+          ]
+        },
+        {
+          "name": "WhereIntent",
+          "samples": [
+            "what city do you have",
+            "what city am I set to",
+            "what city is set",
+            "what place do you have",
+            "what place am I set to",
+            "what place is set",
+            "what location do you have",
+            "what location am I set to",
+            "what location is set",
+            "which city do you have",
+            "which city am I set to",
+            "which city is set",
+            "which place do you have",
+            "which place am I set to",
+            "which place is set",
+            "which location do you have",
+            "which location am I set to",
+            "which location is set",
+            "where am I",
+            "what is my city",
+            "whose times are these",
+            "whose times is this",
+            "whose timetable are these",
+            "whose timetable is this",
+            "which mosque timetable is this",
+            "which mosque timetable do you use",
+            "which mosque times is this",
+            "which mosque times do you use",
+            "what is my location"
+          ]
+        },
+        {
+          "name": "AsrIntent",
+          "slots": [
+            {
+              "name": "asr",
+              "type": "ASR_TYPE"
+            }
+          ],
+          "samples": [
+            "use {asr} asr",
+            "set asr to {asr}",
+            "change asr to {asr}",
+            "asr {asr}",
+            "{asr} asr",
+            "I follow {asr}",
+            "use the {asr} time for asr",
+            "use {asr}"
+          ]
+        },
+        {
+          "name": "LocalMosqueIntent",
+          "samples": [
+            "use my local mosque",
+            "follow my local mosque",
+            "use the local mosque times",
+            "use my mosque's times",
+            "use my mosque's timetable",
+            "reset the method",
+            "reset the calculation",
+            "reset method",
+            "reset calculation"
+          ]
+        },
+        {
+          "name": "RemindersOnIntent",
+          "slots": [
+            {
+              "name": "prayer",
+              "type": "PRAYER"
+            },
+            {
+              "name": "city",
+              "type": "AMAZON.City"
+            }
+          ],
+          "samples": [
+            "remind me at prayer times",
+            "remind me for prayer times",
+            "remind me of prayer times",
+            "remind me at each prayer",
+            "remind me at every prayer",
+            "remind me for each prayer",
+            "remind me for every prayer",
+            "remind me of each prayer",
+            "remind me of every prayer",
+            "remind me to pray",
+            "remind me at {prayer}",
+            "remind me for {prayer}",
+            "remind me of {prayer}",
+            "remind me at {prayer} time",
+            "remind me for {prayer} time",
+            "set a prayer {prayer} reminder",
+            "set a {prayer} reminder",
+            "set prayer {prayer} reminder",
+            "set {prayer} reminder",
+            "set prayer reminders",
+            "turn on prayer reminders",
+            "turn on reminders",
+            "enable prayer reminders",
+            "enable reminders",
+            "start prayer reminders",
+            "start reminders",
+            "turn on {prayer} reminders",
+            "enable {prayer} reminders",
+            "remind me at prayer times in {city}",
+            "give me prayer reminders",
+            "set reminders for prayer times",
+            "set reminders at prayer times",
+            "notify me at prayer times",
+            "alert me at prayer times",
+            "set reminders for {prayer}"
+          ]
+        },
+        {
+          "name": "RemindersOffIntent",
+          "slots": [
+            {
+              "name": "prayer",
+              "type": "PRAYER"
+            }
+          ],
+          "samples": [
+            "turn off my prayer reminders",
+            "turn off my reminders",
+            "turn off the prayer reminders",
+            "turn off the reminders",
+            "turn off prayer reminders",
+            "turn off reminders",
+            "stop my prayer reminders",
+            "stop my reminders",
+            "stop the prayer reminders",
+            "stop the reminders",
+            "stop prayer reminders",
+            "stop reminders",
+            "cancel my prayer reminders",
+            "cancel my reminders",
+            "cancel the prayer reminders",
+            "cancel the reminders",
+            "cancel prayer reminders",
+            "cancel reminders",
+            "disable my prayer reminders",
+            "disable my reminders",
+            "disable the prayer reminders",
+            "disable the reminders",
+            "disable prayer reminders",
+            "disable reminders",
+            "delete my prayer reminders",
+            "delete my reminders",
+            "delete the prayer reminders",
+            "delete the reminders",
+            "delete prayer reminders",
+            "delete reminders",
+            "turn off {prayer} reminders",
+            "stop {prayer} reminders",
+            "cancel {prayer} reminders",
+            "don't remind me at {prayer}",
+            "don't remind me for {prayer}",
+            "don't remind me of {prayer}",
+            "stop reminding me",
+            "no more reminders",
+            "stop reminding me at {prayer}",
+            "stop reminding me for {prayer}",
+            "stop reminding me of {prayer}",
+            "cancel reminding me at {prayer}",
+            "cancel reminding me for {prayer}",
+            "cancel reminding me of {prayer}"
+          ]
+        },
+        {
+          "name": "RemindersStatusIntent",
+          "samples": [
+            "what reminders do I have",
+            "which reminders do I have",
+            "are my reminders on",
+            "what are my prayer reminders",
+            "what are my reminders",
+            "list my prayer reminders",
+            "list my reminders",
+            "reminder status"
+          ]
+        },
+        {
+          "name": "PlayAdhanIntent",
+          "slots": [
+            {
+              "name": "prayer",
+              "type": "PRAYER"
+            }
+          ],
+          "samples": [
+            "play the adhan",
+            "play the azan",
+            "play the athan",
+            "play the adhaan",
+            "play the call to prayer",
+            "play an adhan",
+            "play an azan",
+            "play an athan",
+            "play an adhaan",
+            "play an call to prayer",
+            "play adhan",
+            "play azan",
+            "play athan",
+            "play adhaan",
+            "play call to prayer",
+            "adhan",
+            "azan",
+            "athan",
+            "play the {prayer} adhan",
+            "play the {prayer} azan",
+            "play the {prayer} athan",
+            "adhan for {prayer}",
+            "azan for {prayer}",
+            "athan for {prayer}",
+            "play {prayer} adhan",
+            "play {prayer} azan",
+            "give the adhan",
+            "give the azan",
+            "give the call to prayer",
+            "call to prayer"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent"
+        },
+        {
+          "name": "AMAZON.CancelIntent"
+        },
+        {
+          "name": "AMAZON.StopIntent"
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent"
+        },
+        {
+          "name": "AMAZON.FallbackIntent"
+        },
+        {
+          "name": "AMAZON.YesIntent"
+        },
+        {
+          "name": "AMAZON.NoIntent"
+        },
+        {
+          "name": "AMAZON.PauseIntent"
+        }
+      ],
+      "types": [
+        {
+          "name": "PRAYER",
+          "values": [
+            {
+              "id": "fajr",
+              "name": {
+                "value": "fajr",
+                "synonyms": [
+                  "fajar",
+                  "fudger",
+                  "fadger",
+                  "fujr",
+                  "dawn",
+                  "dawn prayer",
+                  "morning prayer",
+                  "subh",
+                  "fajr prayer"
+                ]
+              }
+            },
+            {
+              "id": "sunrise",
+              "name": {
+                "value": "sunrise",
+                "synonyms": [
+                  "shurooq",
+                  "shuruq",
+                  "shurook",
+                  "ishraq"
+                ]
+              }
+            },
+            {
+              "id": "dhuhr",
+              "name": {
+                "value": "dhuhr",
+                "synonyms": [
+                  "zuhr",
+                  "zohar",
+                  "zohr",
+                  "duhr",
+                  "dhuhur",
+                  "duhur",
+                  "zuhar",
+                  "noon prayer",
+                  "midday prayer",
+                  "lunch prayer",
+                  "dhuhr prayer",
+                  "zuhr prayer"
+                ]
+              }
+            },
+            {
+              "id": "jumuah",
+              "name": {
+                "value": "jumuah",
+                "synonyms": [
+                  "jummah",
+                  "juma",
+                  "jumma",
+                  "jumu'ah",
+                  "friday prayer",
+                  "jumah"
+                ]
+              }
+            },
+            {
+              "id": "asr",
+              "name": {
+                "value": "asr",
+                "synonyms": [
+                  "asar",
+                  "assr",
+                  "ussr",
+                  "aser",
+                  "afternoon prayer",
+                  "asr prayer"
+                ]
+              }
+            },
+            {
+              "id": "maghrib",
+              "name": {
+                "value": "maghrib",
+                "synonyms": [
+                  "magrib",
+                  "maghreb",
+                  "mugrib",
+                  "muhgrib",
+                  "sunset prayer",
+                  "evening prayer",
+                  "maghrib prayer",
+                  "mahgrib"
+                ]
+              }
+            },
+            {
+              "id": "isha",
+              "name": {
+                "value": "isha",
+                "synonyms": [
+                  "esha",
+                  "ishaa",
+                  "eesha",
+                  "isha'a",
+                  "night prayer",
+                  "isha prayer",
+                  "aisha"
+                ]
+              }
+            },
+            {
+              "id": "iftar",
+              "name": {
+                "value": "iftar",
+                "synonyms": [
+                  "iftaar",
+                  "breaking the fast",
+                  "fast breaking",
+                  "if tar"
+                ]
+              }
+            },
+            {
+              "id": "suhoor",
+              "name": {
+                "value": "suhoor",
+                "synonyms": [
+                  "sehri",
+                  "sahur",
+                  "suhur",
+                  "sehar",
+                  "sahoor",
+                  "imsak"
+                ]
+              }
+            },
+            {
+              "id": "all",
+              "name": {
+                "value": "all prayers",
+                "synonyms": [
+                  "every prayer",
+                  "all the prayers",
+                  "each prayer",
+                  "the five prayers",
+                  "all five prayers",
+                  "prayer times",
+                  "prayers"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "ASR_TYPE",
+          "values": [
+            {
+              "id": "hanafi",
+              "name": {
+                "value": "hanafi",
+                "synonyms": [
+                  "hanafee",
+                  "hanfi",
+                  "hanafi asr",
+                  "the later asr"
+                ]
+              }
+            },
+            {
+              "id": "standard",
+              "name": {
+                "value": "standard",
+                "synonyms": [
+                  "shafi",
+                  "shafii",
+                  "shafi'i",
+                  "maliki",
+                  "hanbali",
+                  "jumhur",
+                  "the earlier asr",
+                  "normal"
+                ]
+              }
+            },
+            {
+              "id": "local",
+              "name": {
+                "value": "local mosque",
+                "synonyms": [
+                  "my mosque",
+                  "the mosque",
+                  "mosque"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

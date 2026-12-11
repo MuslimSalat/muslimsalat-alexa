@@ -1,0 +1,1993 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "global quran",
+      "intents": [
+        {
+          "name": "PlaySurahIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "recite surah {surah}",
+            "recite sura {surah}",
+            "recite surat {surah}",
+            "recite chapter {surah}",
+            "play surah {surah}",
+            "play sura {surah}",
+            "play surat {surah}",
+            "play chapter {surah}",
+            "read surah {surah}",
+            "read sura {surah}",
+            "read surat {surah}",
+            "read chapter {surah}",
+            "surah {surah}",
+            "sura {surah}",
+            "surat {surah}",
+            "recite {surah}",
+            "play {surah}",
+            "read {surah}",
+            "recite surah number {number}",
+            "recite surah {number}",
+            "recite sura number {number}",
+            "recite sura {number}",
+            "recite chapter number {number}",
+            "recite chapter {number}",
+            "play surah number {number}",
+            "play surah {number}",
+            "play sura number {number}",
+            "play sura {number}",
+            "play chapter number {number}",
+            "play chapter {number}",
+            "read surah number {number}",
+            "read surah {number}",
+            "read sura number {number}",
+            "read sura {number}",
+            "read chapter number {number}",
+            "read chapter {number}",
+            "surah number {number}",
+            "surah {number}",
+            "chapter number {number}",
+            "chapter {number}",
+            "recite surah {surah} by {reciter}",
+            "recite sura {surah} by {reciter}",
+            "play surah {surah} by {reciter}",
+            "play sura {surah} by {reciter}",
+            "recite {surah} by {reciter}",
+            "play {surah} by {reciter}",
+            "recite surah {surah} with {reciter}",
+            "recite surah {surah} in the voice of {reciter}",
+            "recite sura {surah} with {reciter}",
+            "recite sura {surah} in the voice of {reciter}",
+            "play surah {surah} with {reciter}",
+            "play surah {surah} in the voice of {reciter}",
+            "play sura {surah} with {reciter}",
+            "play sura {surah} in the voice of {reciter}",
+            "recite surah number {number} by {reciter}",
+            "recite surah {number} by {reciter}",
+            "recite chapter number {number} by {reciter}",
+            "recite chapter {number} by {reciter}",
+            "play surah number {number} by {reciter}",
+            "play surah {number} by {reciter}",
+            "play chapter number {number} by {reciter}",
+            "play chapter {number} by {reciter}",
+            "I want to listen to surah {surah}",
+            "I want to listen to sura {surah}",
+            "I want to hear surah {surah}",
+            "I want to hear sura {surah}",
+            "listen to surah {surah}",
+            "listen to sura {surah}",
+            "let me hear surah {surah}",
+            "let me hear sura {surah}"
+          ]
+        },
+        {
+          "name": "PlayAyahIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "ayah",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "recite surah {surah} from verse {ayah}",
+            "recite surah {surah} from ayah {ayah}",
+            "recite surah {surah} from ayat {ayah}",
+            "recite surah {surah} from aya {ayah}",
+            "recite sura {surah} from verse {ayah}",
+            "recite sura {surah} from ayah {ayah}",
+            "recite sura {surah} from ayat {ayah}",
+            "recite sura {surah} from aya {ayah}",
+            "play surah {surah} from verse {ayah}",
+            "play surah {surah} from ayah {ayah}",
+            "play surah {surah} from ayat {ayah}",
+            "play surah {surah} from aya {ayah}",
+            "play sura {surah} from verse {ayah}",
+            "play sura {surah} from ayah {ayah}",
+            "play sura {surah} from ayat {ayah}",
+            "play sura {surah} from aya {ayah}",
+            "read surah {surah} from verse {ayah}",
+            "read surah {surah} from ayah {ayah}",
+            "read surah {surah} from ayat {ayah}",
+            "read surah {surah} from aya {ayah}",
+            "read sura {surah} from verse {ayah}",
+            "read sura {surah} from ayah {ayah}",
+            "read sura {surah} from ayat {ayah}",
+            "read sura {surah} from aya {ayah}",
+            "recite verse {ayah} of surah {surah}",
+            "recite verse {ayah} of sura {surah}",
+            "recite ayah {ayah} of surah {surah}",
+            "recite ayah {ayah} of sura {surah}",
+            "play verse {ayah} of surah {surah}",
+            "play verse {ayah} of sura {surah}",
+            "play ayah {ayah} of surah {surah}",
+            "play ayah {ayah} of sura {surah}",
+            "read verse {ayah} of surah {surah}",
+            "read verse {ayah} of sura {surah}",
+            "read ayah {ayah} of surah {surah}",
+            "read ayah {ayah} of sura {surah}",
+            "surah {surah} verse {ayah}",
+            "surah {surah} ayah {ayah}",
+            "sura {surah} verse {ayah}",
+            "sura {surah} ayah {ayah}",
+            "{surah} verse {ayah}",
+            "{surah} ayah {ayah}",
+            "recite surah number {number} from verse {ayah}",
+            "recite surah number {number} from ayah {ayah}",
+            "recite surah {number} from verse {ayah}",
+            "recite surah {number} from ayah {ayah}",
+            "recite chapter number {number} from verse {ayah}",
+            "recite chapter number {number} from ayah {ayah}",
+            "recite chapter {number} from verse {ayah}",
+            "recite chapter {number} from ayah {ayah}",
+            "play surah number {number} from verse {ayah}",
+            "play surah number {number} from ayah {ayah}",
+            "play surah {number} from verse {ayah}",
+            "play surah {number} from ayah {ayah}",
+            "play chapter number {number} from verse {ayah}",
+            "play chapter number {number} from ayah {ayah}",
+            "play chapter {number} from verse {ayah}",
+            "play chapter {number} from ayah {ayah}",
+            "recite surah {number} verse {ayah}",
+            "recite surah {number} ayah {ayah}",
+            "recite chapter {number} verse {ayah}",
+            "recite chapter {number} ayah {ayah}",
+            "play surah {number} verse {ayah}",
+            "play surah {number} ayah {ayah}",
+            "play chapter {number} verse {ayah}",
+            "play chapter {number} ayah {ayah}",
+            "recite surah {surah} from verse {ayah} by {reciter}",
+            "recite surah {surah} from ayah {ayah} by {reciter}",
+            "recite sura {surah} from verse {ayah} by {reciter}",
+            "recite sura {surah} from ayah {ayah} by {reciter}",
+            "play surah {surah} from verse {ayah} by {reciter}",
+            "play surah {surah} from ayah {ayah} by {reciter}",
+            "play sura {surah} from verse {ayah} by {reciter}",
+            "play sura {surah} from ayah {ayah} by {reciter}",
+            "start surah {surah} at verse {ayah}",
+            "start surah {surah} at ayah {ayah}",
+            "start sura {surah} at verse {ayah}",
+            "start sura {surah} at ayah {ayah}"
+          ]
+        },
+        {
+          "name": "PlayPassageIntent",
+          "slots": [
+            {
+              "name": "passage",
+              "type": "PASSAGE"
+            },
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "recite {passage}",
+            "play {passage}",
+            "read {passage}",
+            "{passage}",
+            "recite {passage} by {reciter}",
+            "play {passage} by {reciter}"
+          ]
+        },
+        {
+          "name": "ContinueIntent",
+          "samples": [
+            "continue",
+            "continue where I left off",
+            "continue where I stopped",
+            "continue from where I stopped",
+            "continue my recitation",
+            "continue the quran",
+            "continue listening",
+            "pick up where I left off",
+            "keep going",
+            "carry on",
+            "resume the quran",
+            "resume recitation",
+            "resume my recitation"
+          ]
+        },
+        {
+          "name": "ChooseReciterIntent",
+          "slots": [
+            {
+              "name": "reciter",
+              "type": "RECITER"
+            }
+          ],
+          "samples": [
+            "use {reciter}",
+            "choose {reciter}",
+            "switch to {reciter}",
+            "change to {reciter}",
+            "change the reciter to {reciter}",
+            "change my reciter to {reciter}",
+            "change reciter to {reciter}",
+            "set the reciter to {reciter}",
+            "set my reciter to {reciter}",
+            "set reciter to {reciter}",
+            "switch the reciter to {reciter}",
+            "switch my reciter to {reciter}",
+            "switch reciter to {reciter}",
+            "use the reciter {reciter}",
+            "use reciter {reciter}",
+            "choose the reciter {reciter}",
+            "choose reciter {reciter}",
+            "{reciter}",
+            "I want {reciter}",
+            "play with {reciter}",
+            "make {reciter} the reciter"
+          ]
+        },
+        {
+          "name": "ListRecitersIntent",
+          "samples": [
+            "which reciters do you have",
+            "which reciters are there",
+            "which reciters are available",
+            "what reciters do you have",
+            "what reciters are there",
+            "what reciters are available",
+            "who are the reciters do you have",
+            "who are the reciters are there",
+            "who are the reciters are available",
+            "list the reciters",
+            "list reciters",
+            "what reciters can I choose",
+            "reciters"
+          ]
+        },
+        {
+          "name": "TranslateIntent",
+          "slots": [
+            {
+              "name": "surah",
+              "type": "SURAH"
+            },
+            {
+              "name": "number",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "ayah",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "passage",
+              "type": "PASSAGE"
+            }
+          ],
+          "samples": [
+            "translate surah {surah} verse {ayah}",
+            "translate surah {surah} ayah {ayah}",
+            "translate sura {surah} verse {ayah}",
+            "translate sura {surah} ayah {ayah}",
+            "translation of surah {surah} verse {ayah}",
+            "translation of surah {surah} ayah {ayah}",
+            "translation of sura {surah} verse {ayah}",
+            "translation of sura {surah} ayah {ayah}",
+            "meaning of surah {surah} verse {ayah}",
+            "meaning of surah {surah} ayah {ayah}",
+            "meaning of sura {surah} verse {ayah}",
+            "meaning of sura {surah} ayah {ayah}",
+            "translate verse {ayah} of surah {surah}",
+            "translate verse {ayah} of sura {surah}",
+            "translate ayah {ayah} of surah {surah}",
+            "translate ayah {ayah} of sura {surah}",
+            "translation of verse {ayah} of surah {surah}",
+            "translation of verse {ayah} of sura {surah}",
+            "translation of ayah {ayah} of surah {surah}",
+            "translation of ayah {ayah} of sura {surah}",
+            "meaning of verse {ayah} of surah {surah}",
+            "meaning of verse {ayah} of sura {surah}",
+            "meaning of ayah {ayah} of surah {surah}",
+            "meaning of ayah {ayah} of sura {surah}",
+            "what does verse {ayah} of surah {surah} mean",
+            "what does verse {ayah} of sura {surah} mean",
+            "what does ayah {ayah} of surah {surah} mean",
+            "what does ayah {ayah} of sura {surah} mean",
+            "translate {passage}",
+            "translation of {passage}",
+            "meaning of {passage}",
+            "what does {passage} mean",
+            "translate surah {number} verse {ayah}",
+            "translate surah {number} ayah {ayah}",
+            "translate chapter {number} verse {ayah}",
+            "translate chapter {number} ayah {ayah}",
+            "translation of surah {number} verse {ayah}",
+            "translation of surah {number} ayah {ayah}",
+            "translation of chapter {number} verse {ayah}",
+            "translation of chapter {number} ayah {ayah}",
+            "read the translation of surah {surah} verse {ayah}",
+            "read the translation of surah {surah} ayah {ayah}",
+            "read the translation of sura {surah} verse {ayah}",
+            "read the translation of sura {surah} ayah {ayah}",
+            "read the translation of {passage}",
+            "tell me the meaning of {passage}",
+            "the meaning of {passage}"
+          ]
+        },
+        {
+          "name": "VerseOfTheDayIntent",
+          "samples": [
+            "the verse of the day",
+            "a verse of the day",
+            "verse of the day",
+            "today's verse",
+            "todays verse",
+            "ayah of the day",
+            "give me the verse of the day",
+            "give me a verse of the day",
+            "give me verse of the day",
+            "tell me the verse of the day",
+            "tell me a verse of the day",
+            "tell me verse of the day",
+            "read me the verse of the day",
+            "read me a verse of the day",
+            "read me verse of the day",
+            "daily verse"
+          ]
+        },
+        {
+          "name": "WhatIsPlayingIntent",
+          "samples": [
+            "what surah is this",
+            "what sura is this",
+            "which surah is this",
+            "which surah is playing",
+            "which sura is this",
+            "which sura is playing",
+            "what is playing",
+            "who is reciting",
+            "who is this reciter",
+            "what am I listening to"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent"
+        },
+        {
+          "name": "AMAZON.CancelIntent"
+        },
+        {
+          "name": "AMAZON.StopIntent"
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent"
+        },
+        {
+          "name": "AMAZON.FallbackIntent"
+        },
+        {
+          "name": "AMAZON.YesIntent"
+        },
+        {
+          "name": "AMAZON.NoIntent"
+        },
+        {
+          "name": "AMAZON.PauseIntent"
+        },
+        {
+          "name": "AMAZON.ResumeIntent"
+        },
+        {
+          "name": "AMAZON.NextIntent"
+        },
+        {
+          "name": "AMAZON.PreviousIntent"
+        },
+        {
+          "name": "AMAZON.StartOverIntent"
+        },
+        {
+          "name": "AMAZON.RepeatIntent"
+        },
+        {
+          "name": "AMAZON.LoopOnIntent"
+        },
+        {
+          "name": "AMAZON.LoopOffIntent"
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent"
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent"
+        }
+      ],
+      "types": [
+        {
+          "name": "SURAH",
+          "values": [
+            {
+              "id": "1",
+              "name": {
+                "value": "al fatihah",
+                "synonyms": [
+                  "fatihah",
+                  "al fatiha",
+                  "fatiha",
+                  "the opening",
+                  "alhamd",
+                  "al hamd",
+                  "the fatiha"
+                ]
+              }
+            },
+            {
+              "id": "2",
+              "name": {
+                "value": "al baqarah",
+                "synonyms": [
+                  "baqarah",
+                  "al baqara",
+                  "baqara",
+                  "the cow",
+                  "bakara"
+                ]
+              }
+            },
+            {
+              "id": "3",
+              "name": {
+                "value": "ali imran",
+                "synonyms": [
+                  "family of imran",
+                  "al imran",
+                  "ale imran",
+                  "imran"
+                ]
+              }
+            },
+            {
+              "id": "4",
+              "name": {
+                "value": "an nisa",
+                "synonyms": [
+                  "nisa",
+                  "al nisa",
+                  "the women"
+                ]
+              }
+            },
+            {
+              "id": "5",
+              "name": {
+                "value": "al maidah",
+                "synonyms": [
+                  "maidah",
+                  "al maida",
+                  "maida",
+                  "the table spread"
+                ]
+              }
+            },
+            {
+              "id": "6",
+              "name": {
+                "value": "al anam",
+                "synonyms": [
+                  "anam",
+                  "the cattle"
+                ]
+              }
+            },
+            {
+              "id": "7",
+              "name": {
+                "value": "al araf",
+                "synonyms": [
+                  "araf",
+                  "the heights",
+                  "aaraf"
+                ]
+              }
+            },
+            {
+              "id": "8",
+              "name": {
+                "value": "al anfal",
+                "synonyms": [
+                  "anfal",
+                  "the spoils of war"
+                ]
+              }
+            },
+            {
+              "id": "9",
+              "name": {
+                "value": "at tawbah",
+                "synonyms": [
+                  "tawbah",
+                  "al tawbah",
+                  "at tawba",
+                  "tawba",
+                  "al tawba",
+                  "the repentance",
+                  "tauba",
+                  "taubah",
+                  "baraah"
+                ]
+              }
+            },
+            {
+              "id": "10",
+              "name": {
+                "value": "yunus",
+                "synonyms": [
+                  "jonah"
+                ]
+              }
+            },
+            {
+              "id": "11",
+              "name": {
+                "value": "hud"
+              }
+            },
+            {
+              "id": "12",
+              "name": {
+                "value": "yusuf",
+                "synonyms": [
+                  "joseph",
+                  "yousuf"
+                ]
+              }
+            },
+            {
+              "id": "13",
+              "name": {
+                "value": "ar rad",
+                "synonyms": [
+                  "rad",
+                  "al rad",
+                  "the thunder"
+                ]
+              }
+            },
+            {
+              "id": "14",
+              "name": {
+                "value": "ibrahim",
+                "synonyms": [
+                  "abraham"
+                ]
+              }
+            },
+            {
+              "id": "15",
+              "name": {
+                "value": "al hijr",
+                "synonyms": [
+                  "hijr",
+                  "the rocky tract"
+                ]
+              }
+            },
+            {
+              "id": "16",
+              "name": {
+                "value": "an nahl",
+                "synonyms": [
+                  "nahl",
+                  "al nahl",
+                  "the bee"
+                ]
+              }
+            },
+            {
+              "id": "17",
+              "name": {
+                "value": "al isra",
+                "synonyms": [
+                  "isra",
+                  "the night journey",
+                  "bani israel"
+                ]
+              }
+            },
+            {
+              "id": "18",
+              "name": {
+                "value": "al kahf",
+                "synonyms": [
+                  "kahf",
+                  "the cave",
+                  "kahaf"
+                ]
+              }
+            },
+            {
+              "id": "19",
+              "name": {
+                "value": "maryam",
+                "synonyms": [
+                  "mary",
+                  "mariam"
+                ]
+              }
+            },
+            {
+              "id": "20",
+              "name": {
+                "value": "taha",
+                "synonyms": [
+                  "ta ha"
+                ]
+              }
+            },
+            {
+              "id": "21",
+              "name": {
+                "value": "al anbya",
+                "synonyms": [
+                  "anbya",
+                  "the prophets",
+                  "anbiya"
+                ]
+              }
+            },
+            {
+              "id": "22",
+              "name": {
+                "value": "al hajj",
+                "synonyms": [
+                  "hajj",
+                  "the pilgrimage"
+                ]
+              }
+            },
+            {
+              "id": "23",
+              "name": {
+                "value": "al muminun",
+                "synonyms": [
+                  "muminun",
+                  "the believers",
+                  "muminoon",
+                  "mominoon"
+                ]
+              }
+            },
+            {
+              "id": "24",
+              "name": {
+                "value": "an nur",
+                "synonyms": [
+                  "nur",
+                  "al nur",
+                  "the light",
+                  "noor"
+                ]
+              }
+            },
+            {
+              "id": "25",
+              "name": {
+                "value": "al furqan",
+                "synonyms": [
+                  "furqan",
+                  "the criterion"
+                ]
+              }
+            },
+            {
+              "id": "26",
+              "name": {
+                "value": "ash shuara",
+                "synonyms": [
+                  "shuara",
+                  "al shuara",
+                  "the poets"
+                ]
+              }
+            },
+            {
+              "id": "27",
+              "name": {
+                "value": "an naml",
+                "synonyms": [
+                  "naml",
+                  "al naml",
+                  "the ant"
+                ]
+              }
+            },
+            {
+              "id": "28",
+              "name": {
+                "value": "al qasas",
+                "synonyms": [
+                  "qasas",
+                  "the stories"
+                ]
+              }
+            },
+            {
+              "id": "29",
+              "name": {
+                "value": "al ankabut",
+                "synonyms": [
+                  "ankabut",
+                  "the spider"
+                ]
+              }
+            },
+            {
+              "id": "30",
+              "name": {
+                "value": "ar rum",
+                "synonyms": [
+                  "rum",
+                  "al rum",
+                  "the romans"
+                ]
+              }
+            },
+            {
+              "id": "31",
+              "name": {
+                "value": "luqman",
+                "synonyms": [
+                  "lukman"
+                ]
+              }
+            },
+            {
+              "id": "32",
+              "name": {
+                "value": "as sajdah",
+                "synonyms": [
+                  "sajdah",
+                  "al sajdah",
+                  "as sajda",
+                  "sajda",
+                  "al sajda",
+                  "the prostration",
+                  "alif lam meem sajdah"
+                ]
+              }
+            },
+            {
+              "id": "33",
+              "name": {
+                "value": "al ahzab",
+                "synonyms": [
+                  "ahzab",
+                  "the combined forces"
+                ]
+              }
+            },
+            {
+              "id": "34",
+              "name": {
+                "value": "saba",
+                "synonyms": [
+                  "sheba"
+                ]
+              }
+            },
+            {
+              "id": "35",
+              "name": {
+                "value": "fatir",
+                "synonyms": [
+                  "originator"
+                ]
+              }
+            },
+            {
+              "id": "36",
+              "name": {
+                "value": "ya sin",
+                "synonyms": [
+                  "yaseen",
+                  "yasin",
+                  "ya seen",
+                  "yaa seen"
+                ]
+              }
+            },
+            {
+              "id": "37",
+              "name": {
+                "value": "as saffat",
+                "synonyms": [
+                  "saffat",
+                  "al saffat",
+                  "those who set the ranks"
+                ]
+              }
+            },
+            {
+              "id": "38",
+              "name": {
+                "value": "sad",
+                "synonyms": [
+                  "the letter saad"
+                ]
+              }
+            },
+            {
+              "id": "39",
+              "name": {
+                "value": "az zumar",
+                "synonyms": [
+                  "zumar",
+                  "al zumar",
+                  "the troops"
+                ]
+              }
+            },
+            {
+              "id": "40",
+              "name": {
+                "value": "ghafir",
+                "synonyms": [
+                  "the forgiver"
+                ]
+              }
+            },
+            {
+              "id": "41",
+              "name": {
+                "value": "fussilat",
+                "synonyms": [
+                  "explained in detail"
+                ]
+              }
+            },
+            {
+              "id": "42",
+              "name": {
+                "value": "ash shuraa",
+                "synonyms": [
+                  "shuraa",
+                  "al shuraa",
+                  "the consultation"
+                ]
+              }
+            },
+            {
+              "id": "43",
+              "name": {
+                "value": "az zukhruf",
+                "synonyms": [
+                  "zukhruf",
+                  "al zukhruf",
+                  "the ornaments of gold"
+                ]
+              }
+            },
+            {
+              "id": "44",
+              "name": {
+                "value": "ad dukhan",
+                "synonyms": [
+                  "dukhan",
+                  "al dukhan",
+                  "the smoke"
+                ]
+              }
+            },
+            {
+              "id": "45",
+              "name": {
+                "value": "al jathiyah",
+                "synonyms": [
+                  "jathiyah",
+                  "al jathiya",
+                  "jathiya",
+                  "the crouching"
+                ]
+              }
+            },
+            {
+              "id": "46",
+              "name": {
+                "value": "al ahqaf",
+                "synonyms": [
+                  "ahqaf",
+                  "the wind curved sandhills"
+                ]
+              }
+            },
+            {
+              "id": "47",
+              "name": {
+                "value": "muhammad"
+              }
+            },
+            {
+              "id": "48",
+              "name": {
+                "value": "al fath",
+                "synonyms": [
+                  "fath",
+                  "the victory"
+                ]
+              }
+            },
+            {
+              "id": "49",
+              "name": {
+                "value": "al hujurat",
+                "synonyms": [
+                  "hujurat",
+                  "the rooms"
+                ]
+              }
+            },
+            {
+              "id": "50",
+              "name": {
+                "value": "qaf",
+                "synonyms": [
+                  "the letter qaf",
+                  "kaf"
+                ]
+              }
+            },
+            {
+              "id": "51",
+              "name": {
+                "value": "adh dhariyat",
+                "synonyms": [
+                  "dhariyat",
+                  "al dhariyat",
+                  "the winnowing winds",
+                  "zariyat"
+                ]
+              }
+            },
+            {
+              "id": "52",
+              "name": {
+                "value": "at tur",
+                "synonyms": [
+                  "tur",
+                  "al tur",
+                  "the mount"
+                ]
+              }
+            },
+            {
+              "id": "53",
+              "name": {
+                "value": "an najm",
+                "synonyms": [
+                  "najm",
+                  "al najm",
+                  "the star"
+                ]
+              }
+            },
+            {
+              "id": "54",
+              "name": {
+                "value": "al qamar",
+                "synonyms": [
+                  "qamar",
+                  "the moon"
+                ]
+              }
+            },
+            {
+              "id": "55",
+              "name": {
+                "value": "ar rahman",
+                "synonyms": [
+                  "rahman",
+                  "al rahman",
+                  "the beneficent",
+                  "the most merciful"
+                ]
+              }
+            },
+            {
+              "id": "56",
+              "name": {
+                "value": "al waqiah",
+                "synonyms": [
+                  "waqiah",
+                  "al waqia",
+                  "waqia",
+                  "the inevitable",
+                  "waqiya"
+                ]
+              }
+            },
+            {
+              "id": "57",
+              "name": {
+                "value": "al hadid",
+                "synonyms": [
+                  "hadid",
+                  "the iron"
+                ]
+              }
+            },
+            {
+              "id": "58",
+              "name": {
+                "value": "al mujadila",
+                "synonyms": [
+                  "mujadila",
+                  "the pleading woman"
+                ]
+              }
+            },
+            {
+              "id": "59",
+              "name": {
+                "value": "al hashr",
+                "synonyms": [
+                  "hashr",
+                  "the exile"
+                ]
+              }
+            },
+            {
+              "id": "60",
+              "name": {
+                "value": "al mumtahanah",
+                "synonyms": [
+                  "mumtahanah",
+                  "al mumtahana",
+                  "mumtahana",
+                  "she that is to be examined"
+                ]
+              }
+            },
+            {
+              "id": "61",
+              "name": {
+                "value": "as saf",
+                "synonyms": [
+                  "saf",
+                  "al saf",
+                  "the ranks"
+                ]
+              }
+            },
+            {
+              "id": "62",
+              "name": {
+                "value": "al jumuah",
+                "synonyms": [
+                  "jumuah",
+                  "al jumua",
+                  "jumua",
+                  "the congregation, friday",
+                  "jummah",
+                  "juma",
+                  "friday"
+                ]
+              }
+            },
+            {
+              "id": "63",
+              "name": {
+                "value": "al munafiqun",
+                "synonyms": [
+                  "munafiqun",
+                  "the hypocrites"
+                ]
+              }
+            },
+            {
+              "id": "64",
+              "name": {
+                "value": "at taghabun",
+                "synonyms": [
+                  "taghabun",
+                  "al taghabun",
+                  "the mutual disillusion"
+                ]
+              }
+            },
+            {
+              "id": "65",
+              "name": {
+                "value": "at talaq",
+                "synonyms": [
+                  "talaq",
+                  "al talaq",
+                  "the divorce"
+                ]
+              }
+            },
+            {
+              "id": "66",
+              "name": {
+                "value": "at tahrim",
+                "synonyms": [
+                  "tahrim",
+                  "al tahrim",
+                  "the prohibition"
+                ]
+              }
+            },
+            {
+              "id": "67",
+              "name": {
+                "value": "al mulk",
+                "synonyms": [
+                  "mulk",
+                  "the sovereignty",
+                  "tabarak",
+                  "tabarakalladhi",
+                  "the kingdom"
+                ]
+              }
+            },
+            {
+              "id": "68",
+              "name": {
+                "value": "al qalam",
+                "synonyms": [
+                  "qalam",
+                  "the pen"
+                ]
+              }
+            },
+            {
+              "id": "69",
+              "name": {
+                "value": "al haqqah",
+                "synonyms": [
+                  "haqqah",
+                  "al haqqa",
+                  "haqqa",
+                  "the reality"
+                ]
+              }
+            },
+            {
+              "id": "70",
+              "name": {
+                "value": "al maarij",
+                "synonyms": [
+                  "maarij",
+                  "the ascending stairways"
+                ]
+              }
+            },
+            {
+              "id": "71",
+              "name": {
+                "value": "nuh",
+                "synonyms": [
+                  "noah",
+                  "nooh"
+                ]
+              }
+            },
+            {
+              "id": "72",
+              "name": {
+                "value": "al jinn",
+                "synonyms": [
+                  "jinn",
+                  "the jinn"
+                ]
+              }
+            },
+            {
+              "id": "73",
+              "name": {
+                "value": "al muzzammil",
+                "synonyms": [
+                  "muzzammil",
+                  "the enshrouded one",
+                  "muzammil"
+                ]
+              }
+            },
+            {
+              "id": "74",
+              "name": {
+                "value": "al muddaththir",
+                "synonyms": [
+                  "muddaththir",
+                  "the cloaked one",
+                  "mudassir"
+                ]
+              }
+            },
+            {
+              "id": "75",
+              "name": {
+                "value": "al qiyamah",
+                "synonyms": [
+                  "qiyamah",
+                  "al qiyama",
+                  "qiyama",
+                  "the resurrection"
+                ]
+              }
+            },
+            {
+              "id": "76",
+              "name": {
+                "value": "al insan",
+                "synonyms": [
+                  "insan",
+                  "the man",
+                  "dahr"
+                ]
+              }
+            },
+            {
+              "id": "77",
+              "name": {
+                "value": "al mursalat",
+                "synonyms": [
+                  "mursalat",
+                  "the emissaries"
+                ]
+              }
+            },
+            {
+              "id": "78",
+              "name": {
+                "value": "an naba",
+                "synonyms": [
+                  "naba",
+                  "al naba",
+                  "the tidings",
+                  "amma"
+                ]
+              }
+            },
+            {
+              "id": "79",
+              "name": {
+                "value": "an naziat",
+                "synonyms": [
+                  "naziat",
+                  "al naziat",
+                  "those who drag forth"
+                ]
+              }
+            },
+            {
+              "id": "80",
+              "name": {
+                "value": "abasa",
+                "synonyms": [
+                  "he frowned"
+                ]
+              }
+            },
+            {
+              "id": "81",
+              "name": {
+                "value": "at takwir",
+                "synonyms": [
+                  "takwir",
+                  "al takwir",
+                  "the overthrowing"
+                ]
+              }
+            },
+            {
+              "id": "82",
+              "name": {
+                "value": "al infitar",
+                "synonyms": [
+                  "infitar",
+                  "the cleaving"
+                ]
+              }
+            },
+            {
+              "id": "83",
+              "name": {
+                "value": "al mutaffifin",
+                "synonyms": [
+                  "mutaffifin",
+                  "the defrauding"
+                ]
+              }
+            },
+            {
+              "id": "84",
+              "name": {
+                "value": "al inshiqaq",
+                "synonyms": [
+                  "inshiqaq",
+                  "the sundering"
+                ]
+              }
+            },
+            {
+              "id": "85",
+              "name": {
+                "value": "al buruj",
+                "synonyms": [
+                  "buruj",
+                  "the mansions of the stars"
+                ]
+              }
+            },
+            {
+              "id": "86",
+              "name": {
+                "value": "at tariq",
+                "synonyms": [
+                  "tariq",
+                  "al tariq",
+                  "the nightcommer"
+                ]
+              }
+            },
+            {
+              "id": "87",
+              "name": {
+                "value": "al ala",
+                "synonyms": [
+                  "ala",
+                  "the most high"
+                ]
+              }
+            },
+            {
+              "id": "88",
+              "name": {
+                "value": "al ghashiyah",
+                "synonyms": [
+                  "ghashiyah",
+                  "al ghashiya",
+                  "ghashiya",
+                  "the overwhelming"
+                ]
+              }
+            },
+            {
+              "id": "89",
+              "name": {
+                "value": "al fajr",
+                "synonyms": [
+                  "fajr",
+                  "the dawn"
+                ]
+              }
+            },
+            {
+              "id": "90",
+              "name": {
+                "value": "al balad",
+                "synonyms": [
+                  "balad",
+                  "the city"
+                ]
+              }
+            },
+            {
+              "id": "91",
+              "name": {
+                "value": "ash shams",
+                "synonyms": [
+                  "shams",
+                  "al shams",
+                  "the sun"
+                ]
+              }
+            },
+            {
+              "id": "92",
+              "name": {
+                "value": "al layl",
+                "synonyms": [
+                  "layl",
+                  "the night"
+                ]
+              }
+            },
+            {
+              "id": "93",
+              "name": {
+                "value": "ad duhaa",
+                "synonyms": [
+                  "duhaa",
+                  "al duhaa",
+                  "the morning hours",
+                  "duha",
+                  "ad duha",
+                  "the morning"
+                ]
+              }
+            },
+            {
+              "id": "94",
+              "name": {
+                "value": "ash sharh",
+                "synonyms": [
+                  "sharh",
+                  "al sharh",
+                  "the relief",
+                  "inshirah",
+                  "alam nashrah"
+                ]
+              }
+            },
+            {
+              "id": "95",
+              "name": {
+                "value": "at tin",
+                "synonyms": [
+                  "tin",
+                  "al tin",
+                  "the fig"
+                ]
+              }
+            },
+            {
+              "id": "96",
+              "name": {
+                "value": "al alaq",
+                "synonyms": [
+                  "alaq",
+                  "the clot",
+                  "iqra"
+                ]
+              }
+            },
+            {
+              "id": "97",
+              "name": {
+                "value": "al qadr",
+                "synonyms": [
+                  "qadr",
+                  "the power",
+                  "the night of power"
+                ]
+              }
+            },
+            {
+              "id": "98",
+              "name": {
+                "value": "al bayyinah",
+                "synonyms": [
+                  "bayyinah",
+                  "al bayyina",
+                  "bayyina",
+                  "the clear proof"
+                ]
+              }
+            },
+            {
+              "id": "99",
+              "name": {
+                "value": "az zalzalah",
+                "synonyms": [
+                  "zalzalah",
+                  "al zalzalah",
+                  "az zalzala",
+                  "zalzala",
+                  "al zalzala",
+                  "the earthquake"
+                ]
+              }
+            },
+            {
+              "id": "100",
+              "name": {
+                "value": "al adiyat",
+                "synonyms": [
+                  "adiyat",
+                  "the courser"
+                ]
+              }
+            },
+            {
+              "id": "101",
+              "name": {
+                "value": "al qariah",
+                "synonyms": [
+                  "qariah",
+                  "al qaria",
+                  "qaria",
+                  "the calamity"
+                ]
+              }
+            },
+            {
+              "id": "102",
+              "name": {
+                "value": "at takathur",
+                "synonyms": [
+                  "takathur",
+                  "al takathur",
+                  "the rivalry in world increase"
+                ]
+              }
+            },
+            {
+              "id": "103",
+              "name": {
+                "value": "al asr",
+                "synonyms": [
+                  "asr",
+                  "the declining day",
+                  "the time"
+                ]
+              }
+            },
+            {
+              "id": "104",
+              "name": {
+                "value": "al humazah",
+                "synonyms": [
+                  "humazah",
+                  "al humaza",
+                  "humaza",
+                  "the traducer"
+                ]
+              }
+            },
+            {
+              "id": "105",
+              "name": {
+                "value": "al fil",
+                "synonyms": [
+                  "fil",
+                  "the elephant",
+                  "feel"
+                ]
+              }
+            },
+            {
+              "id": "106",
+              "name": {
+                "value": "quraysh",
+                "synonyms": [
+                  "quraish"
+                ]
+              }
+            },
+            {
+              "id": "107",
+              "name": {
+                "value": "al maun",
+                "synonyms": [
+                  "maun",
+                  "the small kindnesses"
+                ]
+              }
+            },
+            {
+              "id": "108",
+              "name": {
+                "value": "al kawthar",
+                "synonyms": [
+                  "kawthar",
+                  "the abundance",
+                  "kausar",
+                  "kauthar"
+                ]
+              }
+            },
+            {
+              "id": "109",
+              "name": {
+                "value": "al kafirun",
+                "synonyms": [
+                  "kafirun",
+                  "the disbelievers",
+                  "kafiroon",
+                  "qul ya ayyuhal kafirun"
+                ]
+              }
+            },
+            {
+              "id": "110",
+              "name": {
+                "value": "an nasr",
+                "synonyms": [
+                  "nasr",
+                  "al nasr",
+                  "the divine support"
+                ]
+              }
+            },
+            {
+              "id": "111",
+              "name": {
+                "value": "al masad",
+                "synonyms": [
+                  "masad",
+                  "the palm fiber",
+                  "lahab",
+                  "tabbat"
+                ]
+              }
+            },
+            {
+              "id": "112",
+              "name": {
+                "value": "al ikhlas",
+                "synonyms": [
+                  "ikhlas",
+                  "the sincerity",
+                  "qul huwallahu ahad",
+                  "tawheed"
+                ]
+              }
+            },
+            {
+              "id": "113",
+              "name": {
+                "value": "al falaq",
+                "synonyms": [
+                  "falaq",
+                  "the daybreak",
+                  "qul a'udhu bi rabbil falaq"
+                ]
+              }
+            },
+            {
+              "id": "114",
+              "name": {
+                "value": "an nas",
+                "synonyms": [
+                  "nas",
+                  "al nas",
+                  "mankind",
+                  "qul a'udhu bi rabbin nas"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "RECITER",
+          "values": [
+            {
+              "id": "ar.alafasy",
+              "name": {
+                "value": "mishary rashid alafasy",
+                "synonyms": [
+                  "mishary",
+                  "mishary alafasy",
+                  "alafasy",
+                  "afasy",
+                  "al afasy",
+                  "mishary rashid",
+                  "mishari"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdurrahmaansudais",
+              "name": {
+                "value": "abdul rahman al-sudais",
+                "synonyms": [
+                  "sudais",
+                  "al sudais",
+                  "abdul rahman al sudais",
+                  "abdurrahman sudais",
+                  "sudays"
+                ]
+              }
+            },
+            {
+              "id": "ar.saoodshuraym",
+              "name": {
+                "value": "saud al-shuraim",
+                "synonyms": [
+                  "shuraim",
+                  "shuraym",
+                  "saud al shuraim",
+                  "saud shuraim",
+                  "saood shuraym"
+                ]
+              }
+            },
+            {
+              "id": "ar.husary",
+              "name": {
+                "value": "mahmoud khalil al-husary",
+                "synonyms": [
+                  "husary",
+                  "al husary",
+                  "hussary",
+                  "mahmoud khalil al husary",
+                  "husari"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdulbasitmurattal",
+              "name": {
+                "value": "abdul basit abdul samad",
+                "synonyms": [
+                  "abdul basit",
+                  "abdulbasit",
+                  "abdul baset"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdulbasitmujawwad",
+              "name": {
+                "value": "abdul basit abdul samad (mujawwad)",
+                "synonyms": [
+                  "abdul basit mujawwad",
+                  "abdul basit tajweed",
+                  "mujawwad"
+                ]
+              }
+            },
+            {
+              "id": "ar.minshawi",
+              "name": {
+                "value": "muhammad siddiq al-minshawi",
+                "synonyms": [
+                  "minshawi",
+                  "al minshawi",
+                  "muhammad siddiq al minshawi",
+                  "minshawy"
+                ]
+              }
+            },
+            {
+              "id": "ar.mahermuaiqly",
+              "name": {
+                "value": "maher al-muaiqly",
+                "synonyms": [
+                  "maher",
+                  "maher al muaiqly",
+                  "muaiqly",
+                  "maher al mueaqly",
+                  "maher muaiqly"
+                ]
+              }
+            },
+            {
+              "id": "ar.ghamadi",
+              "name": {
+                "value": "saad al-ghamdi",
+                "synonyms": [
+                  "ghamdi",
+                  "al ghamdi",
+                  "saad al ghamdi",
+                  "saad ghamadi",
+                  "ghamadi"
+                ]
+              }
+            },
+            {
+              "id": "ar.shaatree",
+              "name": {
+                "value": "abu bakr al-shatri",
+                "synonyms": [
+                  "shatri",
+                  "al shatri",
+                  "abu bakr al shatri",
+                  "shaatree"
+                ]
+              }
+            },
+            {
+              "id": "ar.ahmedajamy",
+              "name": {
+                "value": "ahmed al-ajamy",
+                "synonyms": [
+                  "ajamy",
+                  "al ajamy",
+                  "ahmed al ajamy",
+                  "ajmi",
+                  "ahmed al ajmi"
+                ]
+              }
+            },
+            {
+              "id": "ar.yasserdussary",
+              "name": {
+                "value": "yasser al-dosari",
+                "synonyms": [
+                  "yasser al dosari",
+                  "dosari",
+                  "dossary",
+                  "yasser dossary",
+                  "yasser"
+                ]
+              }
+            },
+            {
+              "id": "ar.nasseralqatami",
+              "name": {
+                "value": "nasser al-qatami",
+                "synonyms": [
+                  "qatami",
+                  "nasser al qatami",
+                  "al qatami"
+                ]
+              }
+            },
+            {
+              "id": "ar.hudhaify",
+              "name": {
+                "value": "ali al-hudhaify",
+                "synonyms": [
+                  "hudhaify",
+                  "huthaifi",
+                  "al hudhaifi",
+                  "ali al hudhaify"
+                ]
+              }
+            },
+            {
+              "id": "ar.muhammadayyoub",
+              "name": {
+                "value": "muhammad ayyub",
+                "synonyms": [
+                  "ayyub",
+                  "ayyoub",
+                  "mohammed ayub"
+                ]
+              }
+            },
+            {
+              "id": "ar.abdullahbasfar",
+              "name": {
+                "value": "abdullah basfar",
+                "synonyms": [
+                  "basfar"
+                ]
+              }
+            },
+            {
+              "id": "ar.hanirifai",
+              "name": {
+                "value": "hani ar-rifai",
+                "synonyms": [
+                  "hani rifai",
+                  "rifai",
+                  "hani ar rifai"
+                ]
+              }
+            },
+            {
+              "id": "ar.faresabbad",
+              "name": {
+                "value": "fares abbad",
+                "synonyms": [
+                  "abbad",
+                  "faris abbad"
+                ]
+              }
+            },
+            {
+              "id": "ar.muhammadjibreel",
+              "name": {
+                "value": "muhammad jibreel",
+                "synonyms": [
+                  "jibreel",
+                  "jibril"
+                ]
+              }
+            },
+            {
+              "id": "ar.alijaber",
+              "name": {
+                "value": "ali jaber",
+                "synonyms": [
+                  "jaber"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "PASSAGE",
+          "values": [
+            {
+              "id": "2:255",
+              "name": {
+                "value": "ayat al kursi",
+                "synonyms": [
+                  "ayatul kursi",
+                  "ayat ul kursi",
+                  "ayah al kursi",
+                  "the throne verse",
+                  "the verse of the throne",
+                  "kursi"
+                ]
+              }
+            },
+            {
+              "id": "2:285",
+              "name": {
+                "value": "the last two verses of al baqarah",
+                "synonyms": [
+                  "the last verses of baqarah",
+                  "amana rasul",
+                  "aamanar rasool",
+                  "the end of surah baqarah"
+                ]
+              }
+            },
+            {
+              "id": "59:22",
+              "name": {
+                "value": "the last verses of al hashr",
+                "synonyms": [
+                  "huwallahulladhi",
+                  "the end of surah hashr"
+                ]
+              }
+            },
+            {
+              "id": "24:35",
+              "name": {
+                "value": "the light verse",
+                "synonyms": [
+                  "ayat an nur",
+                  "the verse of light"
+                ]
+              }
+            },
+            {
+              "id": "3:190",
+              "name": {
+                "value": "the last verses of al imran",
+                "synonyms": [
+                  "inna fi khalqis samawati"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

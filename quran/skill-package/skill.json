@@ -1,0 +1,235 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sslCertificateType": "Trusted",
+          "uri": "https://alexa.muslimsalat.com/quran"
+        },
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
+      }
+    },
+    "events": {
+      "endpoint": {
+        "sslCertificateType": "Trusted",
+        "uri": "https://alexa.muslimsalat.com/quran"
+      },
+      "subscriptions": [
+        {
+          "eventName": "SKILL_DISABLED"
+        },
+        {
+          "eventName": "SKILL_PERMISSION_ACCEPTED"
+        },
+        {
+          "eventName": "SKILL_PERMISSION_CHANGED"
+        }
+      ]
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "containsAds": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "locales": {
+        "ar-SA": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-AU": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-CA": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-GB": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-IN": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        },
+        "en-US": {
+          "privacyPolicyUrl": "https://alexa.muslimsalat.com/privacy",
+          "termsOfUseUrl": "https://alexa.muslimsalat.com/terms"
+        }
+      },
+      "usesHealthInfo": false,
+      "usesPersonalInfo": false
+    },
+    "publishingInformation": {
+      "category": "RELIGION_AND_SPIRITUALITY",
+      "distributionMode": "PUBLIC",
+      "isAvailableWorldwide": true,
+      "locales": {
+        "ar-SA": {
+          "description": "القرآن العالمي يتلو أي سورة أو آية بصوت القارئ الذي تختاره، ومنهم مشاري العفاسي وعبد الرحمن السديس وسعود الشريم ومحمود خليل الحصري وعبد الباسط والمنشاوي وماهر المعيقلي وسعد الغامدي.\n\nقل:\n• \"اقرأ سورة الملك\"\n• \"شغل سورة الكهف من الآية العاشرة\"\n• \"شغل آية الكرسي\"\n• \"تابع\": يكمل من حيث توقفت\n• \"القارئ السديس\" لتغيير القارئ\n• \"تفسير سورة البقرة الآية مئتين وخمسة وخمسين\": الآية بصوت القارئ ثم التفسير الميسر\n• \"آية اليوم\"\n\nمجاني وبدون إعلانات من GlobalQuran.com.",
+          "examplePhrases": [
+            "أليكسا، اطلبي من القرآن العالمي اقرأ سورة الملك",
+            "أليكسا، اطلبي من القرآن العالمي تابع",
+            "أليكسا، اسألي القرآن العالمي آية اليوم"
+          ],
+          "keywords": [
+            "القرآن",
+            "القرآن الكريم",
+            "تلاوة",
+            "سورة",
+            "آية",
+            "قارئ",
+            "تفسير",
+            "السديس",
+            "العفاسي"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "القرآن العالمي",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "استمع إلى القرآن الكريم كاملاً بأصوات عشرين قارئاً، وتابع من حيث توقفت، واسمع تفسير أي آية."
+        },
+        "en-AU": {
+          "description": "Global Quran recites any surah or verse of the Quran by the reciter you choose, among them Mishary Alafasy, Abdul Rahman al-Sudais, Saud al-Shuraim, Mahmoud Khalil al-Husary, Abdul Basit, al-Minshawi, Maher al-Muaiqly and Saad al-Ghamdi.\n\nSay:\n• \"Recite Surah Al-Mulk\" or \"Play surah number 36\"\n• \"Play Surah Al-Kahf from verse 10\"\n• \"Play Ayat al-Kursi\"\n• \"Continue\": picks up exactly where you stopped, even days later\n• \"Use Sudais\" to change the reciter, \"Which reciters do you have?\"\n• \"Translate Surah Al-Baqarah verse 255\": the verse recited, then Saheeh International's translation\n• \"Verse of the day\"\n• Pause, resume, next, previous, start over and loop work as usual.\n\nRecitation plays on into the next surah. Free, with no ads, from GlobalQuran.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, ask Global Quran to recite Surah Al-Mulk",
+            "Alexa, ask Global Quran to continue",
+            "Alexa, ask Global Quran for the verse of the day"
+          ],
+          "keywords": [
+            "quran",
+            "koran",
+            "qur'an",
+            "recitation",
+            "surah",
+            "ayah",
+            "islam",
+            "muslim",
+            "tilawat",
+            "reciter",
+            "sudais",
+            "alafasy",
+            "translation"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "Global Quran",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "Listen to the whole Quran by 20 well-known reciters, continue where you stopped, and hear the translation of any verse."
+        },
+        "en-CA": {
+          "description": "Global Quran recites any surah or verse of the Quran by the reciter you choose, among them Mishary Alafasy, Abdul Rahman al-Sudais, Saud al-Shuraim, Mahmoud Khalil al-Husary, Abdul Basit, al-Minshawi, Maher al-Muaiqly and Saad al-Ghamdi.\n\nSay:\n• \"Recite Surah Al-Mulk\" or \"Play surah number 36\"\n• \"Play Surah Al-Kahf from verse 10\"\n• \"Play Ayat al-Kursi\"\n• \"Continue\": picks up exactly where you stopped, even days later\n• \"Use Sudais\" to change the reciter, \"Which reciters do you have?\"\n• \"Translate Surah Al-Baqarah verse 255\": the verse recited, then Saheeh International's translation\n• \"Verse of the day\"\n• Pause, resume, next, previous, start over and loop work as usual.\n\nRecitation plays on into the next surah. Free, with no ads, from GlobalQuran.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, ask Global Quran to recite Surah Al-Mulk",
+            "Alexa, ask Global Quran to continue",
+            "Alexa, ask Global Quran for the verse of the day"
+          ],
+          "keywords": [
+            "quran",
+            "koran",
+            "qur'an",
+            "recitation",
+            "surah",
+            "ayah",
+            "islam",
+            "muslim",
+            "tilawat",
+            "reciter",
+            "sudais",
+            "alafasy",
+            "translation"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "Global Quran",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "Listen to the whole Quran by 20 well-known reciters, continue where you stopped, and hear the translation of any verse."
+        },
+        "en-GB": {
+          "description": "Global Quran recites any surah or verse of the Quran by the reciter you choose, among them Mishary Alafasy, Abdul Rahman al-Sudais, Saud al-Shuraim, Mahmoud Khalil al-Husary, Abdul Basit, al-Minshawi, Maher al-Muaiqly and Saad al-Ghamdi.\n\nSay:\n• \"Recite Surah Al-Mulk\" or \"Play surah number 36\"\n• \"Play Surah Al-Kahf from verse 10\"\n• \"Play Ayat al-Kursi\"\n• \"Continue\": picks up exactly where you stopped, even days later\n• \"Use Sudais\" to change the reciter, \"Which reciters do you have?\"\n• \"Translate Surah Al-Baqarah verse 255\": the verse recited, then Saheeh International's translation\n• \"Verse of the day\"\n• Pause, resume, next, previous, start over and loop work as usual.\n\nRecitation plays on into the next surah. Free, with no ads, from GlobalQuran.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, ask Global Quran to recite Surah Al-Mulk",
+            "Alexa, ask Global Quran to continue",
+            "Alexa, ask Global Quran for the verse of the day"
+          ],
+          "keywords": [
+            "quran",
+            "koran",
+            "qur'an",
+            "recitation",
+            "surah",
+            "ayah",
+            "islam",
+            "muslim",
+            "tilawat",
+            "reciter",
+            "sudais",
+            "alafasy",
+            "translation"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "Global Quran",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "Listen to the whole Quran by 20 well-known reciters, continue where you stopped, and hear the translation of any verse."
+        },
+        "en-IN": {
+          "description": "Global Quran recites any surah or verse of the Quran by the reciter you choose, among them Mishary Alafasy, Abdul Rahman al-Sudais, Saud al-Shuraim, Mahmoud Khalil al-Husary, Abdul Basit, al-Minshawi, Maher al-Muaiqly and Saad al-Ghamdi.\n\nSay:\n• \"Recite Surah Al-Mulk\" or \"Play surah number 36\"\n• \"Play Surah Al-Kahf from verse 10\"\n• \"Play Ayat al-Kursi\"\n• \"Continue\": picks up exactly where you stopped, even days later\n• \"Use Sudais\" to change the reciter, \"Which reciters do you have?\"\n• \"Translate Surah Al-Baqarah verse 255\": the verse recited, then Saheeh International's translation\n• \"Verse of the day\"\n• Pause, resume, next, previous, start over and loop work as usual.\n\nRecitation plays on into the next surah. Free, with no ads, from GlobalQuran.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, ask Global Quran to recite Surah Al-Mulk",
+            "Alexa, ask Global Quran to continue",
+            "Alexa, ask Global Quran for the verse of the day"
+          ],
+          "keywords": [
+            "quran",
+            "koran",
+            "qur'an",
+            "recitation",
+            "surah",
+            "ayah",
+            "islam",
+            "muslim",
+            "tilawat",
+            "reciter",
+            "sudais",
+            "alafasy",
+            "translation"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "Global Quran",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "Listen to the whole Quran by 20 well-known reciters, continue where you stopped, and hear the translation of any verse."
+        },
+        "en-US": {
+          "description": "Global Quran recites any surah or verse of the Quran by the reciter you choose, among them Mishary Alafasy, Abdul Rahman al-Sudais, Saud al-Shuraim, Mahmoud Khalil al-Husary, Abdul Basit, al-Minshawi, Maher al-Muaiqly and Saad al-Ghamdi.\n\nSay:\n• \"Recite Surah Al-Mulk\" or \"Play surah number 36\"\n• \"Play Surah Al-Kahf from verse 10\"\n• \"Play Ayat al-Kursi\"\n• \"Continue\": picks up exactly where you stopped, even days later\n• \"Use Sudais\" to change the reciter, \"Which reciters do you have?\"\n• \"Translate Surah Al-Baqarah verse 255\": the verse recited, then Saheeh International's translation\n• \"Verse of the day\"\n• Pause, resume, next, previous, start over and loop work as usual.\n\nRecitation plays on into the next surah. Free, with no ads, from GlobalQuran.com. Source code: github.com/MuslimSalat/muslimsalat-alexa",
+          "examplePhrases": [
+            "Alexa, ask Global Quran to recite Surah Al-Mulk",
+            "Alexa, ask Global Quran to continue",
+            "Alexa, ask Global Quran for the verse of the day"
+          ],
+          "keywords": [
+            "quran",
+            "koran",
+            "qur'an",
+            "recitation",
+            "surah",
+            "ayah",
+            "islam",
+            "muslim",
+            "tilawat",
+            "reciter",
+            "sudais",
+            "alafasy",
+            "translation"
+          ],
+          "largeIconUri": "https://alexa.muslimsalat.com/static/quran-512.png",
+          "name": "Global Quran",
+          "smallIconUri": "https://alexa.muslimsalat.com/static/quran-108.png",
+          "summary": "Listen to the whole Quran by 20 well-known reciters, continue where you stopped, and hear the translation of any verse."
+        }
+      },
+      "testingInstructions": "Endpoint: https://alexa.muslimsalat.com/quran (Go service, source github.com/MuslimSalat/muslimsalat-alexa). No account linking. Audio: AudioPlayer, MP3 from https://audio.globalquran.com.\n1. \"ask global quran to recite surah al mulk\" plays the whole surah (Mishary Alafasy by default), then continues into the next surah.\n2. \"ask global quran to play surah yasin from verse 10\" plays ayah by ayah. \"ask global quran to play ayat al kursi\".\n3. Pause (\"Alexa, pause\"/\"stop\"), then \"Alexa, resume\" or later \"ask global quran to continue\" resumes at the same point. Next/Previous move by surah (or ayah when playing ayah by ayah). Start over, repeat and loop on/off work; shuffle says it is not available.\n4. \"ask global quran to use sudais\", \"which reciters do you have\".\n5. \"ask global quran to translate surah al baqarah verse 255\" and \"verse of the day\": the verse is recited (an SSML clip) and the translation is read. The Arabic Quran text itself is never read by text-to-speech: Arabic-locale users get the recitation and al-Muyassar's explanation."
+    }
+  }
+}
