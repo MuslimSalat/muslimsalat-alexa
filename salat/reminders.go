@@ -391,3 +391,25 @@ func (s *Skill) lostPermission(u *store.SalatUser, err error) error {
 	}
 	return err
 }
+
+// forget deletes the user's reminders and everything kept about them.
+func (s *Skill) forget(r *req) *alexa.ResponseEnvelope {
+	endpoint, token := r.e.Context.System.APIEndpoint, r.e.Context.System.APIAccessToken
+	if have, err := s.Store.Reminders(r.u.UserID); err == nil && token != "" {
+		uc := *r.u
+		s.background(func() {
+			ctx, cancel := context.WithTimeout(context.Background(), time.Minute)
+			defer cancel()
+			for _, h := range have {
+				if h.At.After(s.now()) {
+					_ = s.API.DeleteReminder(ctx, endpoint, token, h.AlertToken)
+				}
+			}
+			_ = s.Store.ForgetSalatUser(uc.UserID)
+		})
+	}
+	if err := s.Store.ForgetSalatUser(r.u.UserID); err != nil {
+		log.Printf("salat: forget: %v", err)
+	}
+	return s.say(r, t(r.l, "forgotten"))
+}

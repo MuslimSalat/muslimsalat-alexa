@@ -479,6 +479,24 @@
           ]
         },
         {
+          "name": "ForgetIntent",
+          "samples": [
+            "forget me",
+            "delete my data",
+            "delete my information",
+            "delete my details",
+            "erase my data",
+            "erase my information",
+            "erase my details",
+            "remove my data",
+            "remove my information",
+            "remove my details",
+            "forget my data",
+            "forget my city",
+            "forget my information"
+          ]
+        },
+        {
           "name": "PlayAdhanIntent",
           "slots": [
             {

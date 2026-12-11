@@ -99,6 +99,9 @@ func main() {
 	go func() { // housekeeping: old cached months and old clips
 		for {
 			_ = st.PruneMonths(time.Now().AddDate(0, -2, 0).Format("2006-01"))
+			if n, err := st.PurgeInactive(time.Now().AddDate(-1, 0, 0)); err == nil && n > 0 {
+				log.Printf("deleted %d users inactive for a year", n)
+			}
 			clipMaker.Prune(60*24*time.Hour, 5000)
 			select {
 			case <-ctx.Done():

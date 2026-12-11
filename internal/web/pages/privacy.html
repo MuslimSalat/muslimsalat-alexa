@@ -10,11 +10,11 @@
 <h2>MuslimSalat skill</h2>
 <table>
 <tr><th>What we keep</th><th>Why</th><th>How long</th></tr>
-<tr><td>Your city, if you tell the skill “my city is …”</td><td>To answer with your prayer times next time</td><td>Until you change it or disable the skill</td></tr>
-<tr><td>If you allow the <b>device address</b> permission: only the city, region and country of the address set in the Alexa app (never the street)</td><td>The same: your place for prayer times</td><td>Until you remove the permission or disable the skill</td></tr>
-<tr><td>Your Asr choice (Hanafi or standard), only if you chose one</td><td>To give that Asr time</td><td>Until you change it or disable the skill</td></tr>
-<tr><td>If you turn on <b>reminders</b>: which prayers you chose, the reminders' times and the IDs Alexa gave them</td><td>To keep your reminders matched to the timetable and to delete them when you turn them off</td><td>Until you turn reminders off, remove the permission, or disable the skill</td></tr>
-<tr><td>Your user ID, language and Alexa region</td><td>To find the above when you come back, and to reach Alexa's reminder service in your region</td><td>Until you disable the skill</td></tr>
+<tr><td>Your city, if you tell the skill “my city is …”</td><td>To answer with your prayer times next time</td><td>Until you change it or say “forget me”</td></tr>
+<tr><td>If you allow the <b>device address</b> permission: only the city, region and country of the address set in the Alexa app (never the street)</td><td>The same: your place for prayer times</td><td>Until you remove the permission or say “forget me”</td></tr>
+<tr><td>Your Asr choice (Hanafi or standard), only if you chose one</td><td>To give that Asr time</td><td>Until you change it or say “forget me”</td></tr>
+<tr><td>If you turn on <b>reminders</b>: which prayers you chose, the reminders' times and the IDs Alexa gave them</td><td>To keep your reminders matched to the timetable and to delete them when you turn them off</td><td>Until you turn reminders off, remove the permission, or say “forget me”</td></tr>
+<tr><td>Your user ID, language and Alexa region</td><td>To find the above when you come back, and to reach Alexa's reminder service in your region</td><td>Until you say “forget me”, or after 12 months without use</td></tr>
 </table>
 <p>To answer, the server asks the MuslimSalat API (muslimsalat.com) for prayer times for a <b>place</b>: a city name, never anything that identifies you.</p>
 <p>Reminders are created in your Alexa account through Amazon's Reminders API, with the permission you give. You can see and delete them in the Alexa app at any time.</p>
@@ -22,7 +22,7 @@
 <h2>Global Quran skill</h2>
 <table>
 <tr><th>What we keep</th><th>Why</th><th>How long</th></tr>
-<tr><td>Your user ID, the reciter you chose, the surah or verse you last listened to and where it stopped, and whether repeat is on</td><td>So “continue” picks up where you stopped</td><td>Until you disable the skill</td></tr>
+<tr><td>Your user ID, the reciter you chose, the surah or verse you last listened to and where it stopped, and whether repeat is on</td><td>So “continue” picks up where you stopped</td><td>Until you say “forget me”, or after 12 months without use</td></tr>
 </table>
 <p>To answer, the server asks the Global Quran API (globalquran.com) for Quran text and recitations. Nothing about you is sent.</p>
 
@@ -30,7 +30,7 @@
 <p>Our server keeps short technical logs of errors (for example, “the prayer times service did not answer”) for up to 30 days, to fix problems. They do not contain what you said.</p>
 
 <h2>Deleting your data</h2>
-<p><b>Disable the skill</b> in the Alexa app and everything we keep for you is deleted at once (Amazon tells our server when a skill is disabled). You can also say “Alexa, ask MuslimSalat to turn off reminders”, change your city by voice, or remove a permission in the Alexa app. For anything else write to <a href="mailto:info@globalquran.com">info@globalquran.com</a>.</p>
+<p>Say <b>“Alexa, ask MuslimSalat to forget me”</b> or <b>“Alexa, ask Global Quran to forget me”</b> and everything that skill keeps for you is deleted at once, including your MuslimSalat reminders. When you disable a skill in the Alexa app, Amazon stops sending us your requests, and whatever we kept is deleted once you have not used the skill for 12 months (sooner where Amazon tells our server the skill was disabled). You can also say “Alexa, ask MuslimSalat to turn off reminders”, change your city by voice, or remove a permission in the Alexa app. For anything else write to <a href="mailto:info@globalquran.com">info@globalquran.com</a>.</p>
 
 <h2>Children</h2>
 <p>The skills are not directed to children and collect no personal information from anyone.</p>

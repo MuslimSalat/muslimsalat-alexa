@@ -224,6 +224,25 @@ func (s *Store) ForgetQuranUser(id string) error {
 	return err
 }
 
+// PurgeInactive deletes users who have not used a skill since a time (and their reminder records).
+func (s *Store) PurgeInactive(before time.Time) (int64, error) {
+	cut := before.Unix()
+	if _, err := s.db.Exec(`DELETE FROM salat_reminders WHERE user_id IN (SELECT user_id FROM salat_users WHERE updated < ? AND topped_up < ?)`, cut, cut); err != nil {
+		return 0, err
+	}
+	r1, err := s.db.Exec(`DELETE FROM salat_users WHERE updated < ? AND topped_up < ?`, cut, cut)
+	if err != nil {
+		return 0, err
+	}
+	r2, err := s.db.Exec(`DELETE FROM quran_users WHERE updated < ?`, cut)
+	if err != nil {
+		return 0, err
+	}
+	a, _ := r1.RowsAffected()
+	b, _ := r2.RowsAffected()
+	return a + b, nil
+}
+
 // Counts are for /health.
 func (s *Store) Counts() (salatUsers, reminderUsers, quranUsers int) {
 	_ = s.db.QueryRow(`SELECT COUNT(*) FROM salat_users`).Scan(&salatUsers)

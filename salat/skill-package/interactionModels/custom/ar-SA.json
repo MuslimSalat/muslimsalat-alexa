@@ -298,6 +298,15 @@
           ]
         },
         {
+          "name": "ForgetIntent",
+          "samples": [
+            "احذف بياناتي",
+            "انسني",
+            "امسح بياناتي",
+            "احذف معلوماتي"
+          ]
+        },
+        {
           "name": "PlayAdhanIntent",
           "slots": [
             {

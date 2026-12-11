@@ -239,6 +239,9 @@ func (s *Skill) intent(r *req) *alexa.ResponseEnvelope {
 		return s.translate(r, true)
 	case "WhatIsPlayingIntent":
 		return s.whatIsPlaying(r)
+	case "ForgetIntent":
+		_ = s.Store.ForgetQuranUser(r.u.UserID)
+		return alexa.NewResponse().Speak(t(r.l, "forgotten")).End().Build()
 	case "AMAZON.PauseIntent", "AMAZON.CancelIntent", "AMAZON.StopIntent":
 		// while audio plays, "Alexa, stop" comes as PauseIntent: stop and keep the place
 		if s.playing(r) {

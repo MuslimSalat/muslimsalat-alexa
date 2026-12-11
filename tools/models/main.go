@@ -191,6 +191,7 @@ func salatModel(ar bool) model {
 				"(فعل|شغل) التذكير", "(فعل|شغل) تذكير الصلاة", "(فعل|شغل) تذكيرات الصلاة", "ذكرني بأوقات الصلاة في {city}", "نبهني (بأوقات الصلاة|بالصلاة)")},
 			{"RemindersOffIntent", []slot{p}, samples("(أوقف|ألغ|أطفئ) (التذكير|التذكيرات|تذكيرات الصلاة)", "لا تذكرني", "(أوقف|ألغ) تذكير {prayer}")},
 			{"RemindersStatusIntent", nil, samples("ما (هي |)تذكيراتي", "هل التذكير مفعل", "أي تذكيرات عندي")},
+			{"ForgetIntent", nil, samples("احذف بياناتي", "انسني", "امسح بياناتي", "احذف معلوماتي")},
 			{"PlayAdhanIntent", []slot{p}, samples("(شغل|ارفع|أسمعني) الأذان", "الأذان", "(شغل|ارفع) أذان {prayer}", "أذان {prayer}")},
 		}
 		lm.Types = []slotType{prayerType(true), asrType(true), {Name: "CITY", Values: cityValues(arCities)}}
@@ -232,6 +233,7 @@ func salatModel(ar bool) model {
 			{"RemindersOffIntent", []slot{p}, samples("(turn off|stop|cancel|disable|delete) (my |the |)(prayer |)reminders", "(turn off|stop|cancel) {prayer} reminders",
 				"don't remind me (at|for|of) {prayer}", "stop reminding me", "no more reminders", "(stop|cancel) reminding me (at|for|of) {prayer}")},
 			{"RemindersStatusIntent", nil, samples("(what|which) reminders do I have", "are my reminders on", "(what are|list) my (prayer |)reminders", "reminder status")},
+			{"ForgetIntent", nil, samples("forget me", "(delete|erase|remove) my (data|information|details)", "forget my (data|city|information)")},
 			{"PlayAdhanIntent", []slot{p}, samples("play (the |an |)(adhan|azan|athan|adhaan|call to prayer)", "(adhan|azan|athan)", "play the {prayer} (adhan|azan|athan)",
 				"(adhan|azan|athan) for {prayer}", "play {prayer} (adhan|azan)", "give the (adhan|azan|call to prayer)", "call to prayer")},
 		}
@@ -270,6 +272,7 @@ func quranModel(ar bool) model {
 				"(تفسير|معنى) {passage}", "(فسر|اشرح) الآية {ayah} من سورة {surah}", "(تفسير|معنى) السورة رقم {number} الآية {ayah}")},
 			{"VerseOfTheDayIntent", nil, samples("آية اليوم", "(ما|ما هي) آية اليوم", "أسمعني آية اليوم")},
 			{"WhatIsPlayingIntent", nil, samples("ما (هذه|هذي) السورة", "أي سورة هذه", "ماذا يشغل", "من القارئ")},
+			{"ForgetIntent", nil, samples("احذف بياناتي", "انسني", "امسح بياناتي", "احذف معلوماتي")},
 		}
 		lm.Types = []slotType{surahType(true), reciterType(true), passageType(true)}
 	} else {
@@ -294,6 +297,7 @@ func quranModel(ar bool) model {
 				"(translate|translation of|meaning of) {passage}", "what does {passage} mean", "(translate|translation of) (surah|chapter) {number} (verse|ayah) {ayah}",
 				"read the translation of (surah|sura) {surah} (verse|ayah) {ayah}", "read the translation of {passage}", "(tell me |)the meaning of {passage}")},
 			{"VerseOfTheDayIntent", nil, samples("(the |a |)verse of the day", "(today's|todays) verse", "ayah of the day", "(give me|tell me|read me) (the |a |)verse of the day", "daily verse")},
+			{"ForgetIntent", nil, samples("forget me", "(delete|erase|remove) my (data|information|details)", "forget (my data|where I stopped)")},
 			{"WhatIsPlayingIntent", nil, samples("what (surah|sura) is this", "which (surah|sura) is (this|playing)", "what is playing", "who is (reciting|this reciter)", "what am I listening to")},
 		}
 		lm.Types = []slotType{surahType(false), reciterType(false), passageType(false)}
@@ -445,14 +449,16 @@ const salatTesting = `Endpoint: https://alexa.muslimsalat.com/salat (Go service,
 2. "ask muslim salat when is Maghrib", "next prayer", "prayer times", "prayer times tomorrow", "which way is the qibla", "what's the Islamic date", "when is iftar" (outside Ramadan it gives the expected start of Ramadan and the first day's times).
 3. Reminders: "ask muslim salat to remind me at prayer times". The user's request is their consent for the batch the skill describes: one reminder at each prayer (Fajr, Dhuhr, Asr, Maghrib, Isha; in Ramadan also suhoor) for the next 14 days. Prayer times change daily, so these are one-off reminders at each day's exact time, not a repeating reminder; the skill adds the following days whenever the user talks to it (Alexa allows creating reminders only in session), and the last reminder says how to renew. Without the reminders permission the skill asks for it by voice (Connections AskFor). "turn off reminders" deletes them. "remind me at fajr" adds one prayer.
 4. "ask muslim salat to play the adhan" plays a 3.5-minute adhan in SSML (Fajr: "play the fajr adhan", 4 minutes).
-5. The device address permission is optional: "use my device address". Only city, region and country are read.`
+5. The device address permission is optional: "use my device address". Only city, region and country are read.
+6. "ask muslim salat to forget me" deletes everything the skill keeps for the user, including their reminders.`
 
 const quranTesting = `Endpoint: https://alexa.muslimsalat.com/quran (Go service, source github.com/MuslimSalat/muslimsalat-alexa). No account linking. Audio: AudioPlayer, MP3 from https://audio.globalquran.com.
 1. "ask global quran to recite surah al mulk" plays the whole surah (Mishary Alafasy by default), then continues into the next surah.
 2. "ask global quran to play surah yasin from verse 10" plays ayah by ayah. "ask global quran to play ayat al kursi".
 3. Pause ("Alexa, pause"/"stop"), then "Alexa, resume" or later "ask global quran to continue" resumes at the same point. Next/Previous move by surah (or ayah when playing ayah by ayah). Start over, repeat and loop on/off work; shuffle says it is not available.
 4. "ask global quran to use sudais", "which reciters do you have".
-5. "ask global quran to translate surah al baqarah verse 255" and "verse of the day": the verse is recited (an SSML clip) and the translation is read. The Arabic Quran text itself is never read by text-to-speech: Arabic-locale users get the recitation and al-Muyassar's explanation.`
+5. "ask global quran to translate surah al baqarah verse 255" and "verse of the day": the verse is recited (an SSML clip) and the translation is read. The Arabic Quran text itself is never read by text-to-speech: Arabic-locale users get the recitation and al-Muyassar's explanation.
+6. "ask global quran to forget me" deletes the saved reciter and position.`
 
 func write(path string, v any) {
 	b, err := json.MarshalIndent(v, "", "  ")

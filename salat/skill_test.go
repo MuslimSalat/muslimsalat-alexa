@@ -328,3 +328,15 @@ func TestDuration(t *testing.T) {
 	}
 	_ = prayer.Fajr
 }
+
+func TestForgetMe(t *testing.T) {
+	h := newHarness(t, "Europe/London", "London", london)
+	h.setCity("London")
+	h.ask("en-GB", "RemindersOnIntent", nil, "reminders")
+	contains(t, speech(h.ask("en-GB", "ForgetIntent", nil, "reminders")), "Nothing about you is kept.")
+	u, _ := h.st.SalatUser("user-1")
+	rem, _ := h.st.Reminders("user-1")
+	if u.Place != "" || len(rem) != 0 || len(h.api.active()) != 0 {
+		t.Errorf("kept: %+v, %d records, %d reminders at Alexa", u, len(rem), len(h.api.active()))
+	}
+}

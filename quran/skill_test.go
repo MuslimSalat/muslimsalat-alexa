@@ -328,3 +328,12 @@ func TestDisableForgets(t *testing.T) {
 		t.Error("kept after disable")
 	}
 }
+
+func TestForgetMe(t *testing.T) {
+	h := newHarness(t)
+	h.do("AudioPlayer.PlaybackStopped", "", nil, opts{token: "gq1|ar.alafasy|18|0", offset: 5})
+	h.do("IntentRequest", "ForgetIntent", nil, opts{})
+	if u, _ := h.st.QuranUser("user-1"); u.Token != "" {
+		t.Error("kept after forget")
+	}
+}

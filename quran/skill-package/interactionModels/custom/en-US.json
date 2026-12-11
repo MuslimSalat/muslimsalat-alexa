@@ -374,6 +374,23 @@
           ]
         },
         {
+          "name": "ForgetIntent",
+          "samples": [
+            "forget me",
+            "delete my data",
+            "delete my information",
+            "delete my details",
+            "erase my data",
+            "erase my information",
+            "erase my details",
+            "remove my data",
+            "remove my information",
+            "remove my details",
+            "forget my data",
+            "forget where I stopped"
+          ]
+        },
+        {
           "name": "WhatIsPlayingIntent",
           "samples": [
             "what surah is this",

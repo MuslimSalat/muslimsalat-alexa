@@ -38,6 +38,7 @@ var texts = map[string]map[string]string{
 		"card_title":    "Global Quran",
 		"and":           " and ",
 		"end":           "That was the end of the Quran. Sadaqallahul azim.",
+		"forgotten":     "Done. I've deleted your reciter and where you stopped listening. Nothing about you is kept.",
 	},
 	"ar": {
 		"welcome":       "السلام عليكم، أهلاً بك في القرآن العالمي. ",
@@ -69,6 +70,7 @@ var texts = map[string]map[string]string{
 		"card_title":    "القرآن العالمي",
 		"and":           " و",
 		"end":           "انتهت التلاوة إلى آخر المصحف. صدق الله العظيم.",
+		"forgotten":     "تم. حذفت القارئ الذي اخترته وموضع توقفك. لم يعد محفوظاً عنك شيء.",
 	},
 }
 

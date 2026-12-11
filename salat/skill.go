@@ -175,6 +175,8 @@ func (s *Skill) intent(r *req, q query) *alexa.ResponseEnvelope {
 		return s.remindersStatus(r)
 	case "PlayAdhanIntent":
 		return s.adhan(r, q)
+	case "ForgetIntent":
+		return s.forget(r)
 	case "AMAZON.HelpIntent":
 		return alexa.NewResponse().Speak(t(r.l, "help")).Ask(t(r.l, "reprompt")).Build()
 	case "AMAZON.CancelIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.NoIntent", "AMAZON.PauseIntent":
